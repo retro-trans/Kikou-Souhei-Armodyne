@@ -1,0 +1,570 @@
+{
+ "screen": [
+  640,
+  480
+ ],
+ "source": "emulator capture of the English build",
+ "screens": {
+  "battle_command": [
+   {
+    "n": 1,
+    "element": "turn and mode",
+    "x": 0,
+    "y": 20,
+    "width": 239,
+    "height": 29,
+    "limit": "one line",
+    "ids": {
+     "Command Mode": [
+      "elf:1e4b20"
+     ],
+     "Active Mode": [
+      "elf:1e5260"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "terrain info",
+    "x": 24,
+    "y": 102,
+    "width": 96,
+    "height": 214,
+    "limit": "number columns at the right",
+    "ids": {
+     "Height": [
+      "elf:1f3518"
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "element": "command list",
+    "x": 354,
+    "y": 173,
+    "width": 149,
+    "height": 185,
+    "limit": "list box width",
+    "ids": {
+     "Active": [
+      "elf:1e7ee8"
+     ],
+     "Platoon Info": [
+      "elf:1e7ef8"
+     ],
+     "Mission Info": [
+      "elf:1e53a0"
+     ],
+     "Suspend": [
+      "elf:1f34d8"
+     ],
+     "Retry": [
+      "elf:1e7f38"
+     ],
+     "Manual": [
+      "elf:1e53c0"
+     ],
+     "Settings": [
+      "elf:1f32f0"
+     ]
+    }
+   },
+   {
+    "n": 4,
+    "element": "turn order tags",
+    "x": 503,
+    "y": 80,
+    "width": 136,
+    "height": 293,
+    "limit": "about 14 letters",
+    "ids": {
+     "Wraith": [
+      "6_36:0c466",
+      "6_36:0c4a6"
+     ]
+    }
+   }
+  ],
+  "battle_hit": [
+   {
+    "n": 1,
+    "element": "attack modifiers",
+    "x": 4,
+    "y": 114,
+    "width": 114,
+    "height": 160,
+    "limit": "drawn as pictures",
+    "ids": {
+     "Arms": [
+      "elf:1f3508"
+     ],
+     "Facing": [
+      "elf:1f3510"
+     ],
+     "Height": [
+      "elf:1f3518"
+     ],
+     "Lasting": [
+      "elf:1f3520"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "defence modifiers",
+    "x": 523,
+    "y": 114,
+    "width": 109,
+    "height": 160,
+    "limit": "drawn as pictures",
+    "ids": {
+     "Terrain": [
+      "elf:1f3528"
+     ],
+     "Cover": [
+      "elf:1f3530"
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "element": "attacker",
+    "x": 91,
+    "y": 394,
+    "width": 167,
+    "height": 71,
+    "limit": "name: 13 letters",
+    "ids": {}
+   },
+   {
+    "n": 4,
+    "element": "hit chance",
+    "x": 263,
+    "y": 383,
+    "width": 115,
+    "height": 80,
+    "limit": "picture",
+    "ids": {}
+   },
+   {
+    "n": 5,
+    "element": "defender",
+    "x": 407,
+    "y": 394,
+    "width": 138,
+    "height": 71,
+    "limit": "name: 13 letters",
+    "ids": {}
+   }
+  ],
+  "battle_unit": [
+   {
+    "n": 1,
+    "element": "unit panel",
+    "x": 24,
+    "y": 370,
+    "width": 606,
+    "height": 102,
+    "limit": "names 13 letters, weapons 16",
+    "ids": {
+     "Intercept": [
+      "elf:1e7fc8"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "turn order tags",
+    "x": 503,
+    "y": 80,
+    "width": 136,
+    "height": 293,
+    "limit": "about 16 letters",
+    "ids": {
+     "Guerrilla Leader": [
+      "6_36:0c3a6"
+     ]
+    }
+   }
+  ],
+  "database_list": [
+   {
+    "n": 1,
+    "element": "title",
+    "x": 0,
+    "y": 20,
+    "width": 223,
+    "height": 29,
+    "limit": "one line",
+    "ids": {
+     "Database": [
+      "elf:1e51c8"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "entry list",
+    "x": 51,
+    "y": 78,
+    "width": 252,
+    "height": 274,
+    "limit": "list box width",
+    "ids": {
+     "Judith Anson": [
+      "7_10:00818"
+     ],
+     "Stewart Somers": [
+      "7_10:009a7"
+     ],
+     "Colonel Dyson": [
+      "7_10:00a01"
+     ]
+    }
+   }
+  ],
+  "dialogue": [
+   {
+    "n": 1,
+    "element": "speaker",
+    "x": 163,
+    "y": 334,
+    "width": 64,
+    "height": 22,
+    "limit": "tab grows with the name",
+    "ids": {
+     "Gary": [
+      "6_36:0c066"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "dialogue",
+    "x": 160,
+    "y": 349,
+    "width": 457,
+    "height": 107,
+    "limit": "424 px, 3 lines; wraps by whole words",
+    "ids": {}
+   }
+  ],
+  "hangar": [
+   {
+    "n": 1,
+    "element": "unit list",
+    "x": 0,
+    "y": 118,
+    "width": 227,
+    "height": 267,
+    "limit": "13 letters",
+    "ids": {
+     "- No crew -": [
+      "elf:1e54f8"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "unit info",
+    "x": 373,
+    "y": 56,
+    "width": 241,
+    "height": 338,
+    "limit": "right column right-aligned",
+    "ids": {
+     "Not for space": [
+      "elf:1e4ba8"
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "element": "help bar",
+    "x": 7,
+    "y": 430,
+    "width": 625,
+    "height": 37,
+    "limit": "one line, buttons at the right",
+    "ids": {
+     "Ready to sortie": [
+      "elf:1e6188"
+     ]
+    }
+   }
+  ],
+  "mission_info": [
+   {
+    "n": 1,
+    "element": "mission list",
+    "x": 31,
+    "y": 154,
+    "width": 218,
+    "height": 60,
+    "limit": "31 letters",
+    "ids": {
+     "Alhali City": [
+      "6_36:03bd8"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "mission info",
+    "x": 372,
+    "y": 58,
+    "width": 240,
+    "height": 336,
+    "limit": "description: 3 lines",
+    "ids": {}
+   },
+   {
+    "n": 3,
+    "element": "help bar",
+    "x": 7,
+    "y": 430,
+    "width": 625,
+    "height": 37,
+    "limit": "one line",
+    "ids": {}
+   }
+  ],
+  "name_entry": [
+   {
+    "n": 1,
+    "element": "given name",
+    "x": 191,
+    "y": 58,
+    "width": 179,
+    "height": 56,
+    "limit": "10 letters",
+    "ids": {}
+   },
+   {
+    "n": 2,
+    "element": "family name",
+    "x": 412,
+    "y": 58,
+    "width": 178,
+    "height": 56,
+    "limit": "10 letters",
+    "ids": {}
+   },
+   {
+    "n": 3,
+    "element": "letters",
+    "x": 191,
+    "y": 140,
+    "width": 417,
+    "height": 254,
+    "limit": "ABC, Kana, Kanji pages",
+    "ids": {}
+   },
+   {
+    "n": 4,
+    "element": "buttons",
+    "x": 24,
+    "y": 252,
+    "width": 156,
+    "height": 142,
+    "limit": "",
+    "ids": {}
+   }
+  ],
+  "recruit": [
+   {
+    "n": 1,
+    "element": "candidates",
+    "x": 56,
+    "y": 249,
+    "width": 278,
+    "height": 145,
+    "limit": "initial + family name, 13 letters",
+    "ids": {}
+   },
+   {
+    "n": 2,
+    "element": "member info",
+    "x": 372,
+    "y": 58,
+    "width": 240,
+    "height": 336,
+    "limit": "labels are pictures",
+    "ids": {}
+   }
+  ],
+  "save_list": [
+   {
+    "n": 1,
+    "element": "save slots",
+    "x": 36,
+    "y": 100,
+    "width": 574,
+    "height": 167,
+    "limit": "two lines per slot",
+    "ids": {
+     "Lanka Island": [
+      "6_36:03ab8"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "help bar",
+    "x": 7,
+    "y": 430,
+    "width": 625,
+    "height": 37,
+    "limit": "one line",
+    "ids": {
+     "Choose where to save.": [
+      "elf:1e6f90"
+     ]
+    }
+   }
+  ],
+  "setup_menu": [
+   {
+    "n": 1,
+    "element": "menu",
+    "x": 31,
+    "y": 93,
+    "width": 145,
+    "height": 279,
+    "limit": "list box width",
+    "ids": {
+     "End Setup": [
+      "elf:1e53e0"
+     ],
+     "Member Rooms": [
+      "elf:1e5360"
+     ],
+     "Hangar": [
+      "elf:1e5370"
+     ],
+     "Supply": [
+      "elf:1e5380"
+     ],
+     "Stock": [
+      "elf:1e5390"
+     ],
+     "Mission Info": [
+      "elf:1e53a0"
+     ],
+     "Database": [
+      "elf:1e51c8"
+     ],
+     "Settings": [
+      "elf:1f32f0"
+     ],
+     "Save": [
+      "elf:1f3180",
+      "elf:1f32e0"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "platoon info",
+    "x": 245,
+    "y": 80,
+    "width": 300,
+    "height": 100,
+    "limit": "two columns",
+    "ids": {
+     "Platoon Info": [
+      "elf:1e7ef8"
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "element": "help bar",
+    "x": 7,
+    "y": 430,
+    "width": 625,
+    "height": 37,
+    "limit": "one line",
+    "ids": {
+     "Go to the member rooms.": [
+      "elf:1e62c0"
+     ]
+    }
+   }
+  ],
+  "supply_items": [
+   {
+    "n": 1,
+    "element": "item list",
+    "x": 42,
+    "y": 203,
+    "width": 299,
+    "height": 189,
+    "limit": "price at the right",
+    "ids": {
+     "Repair Kit 1": [
+      "6_36:1c41e"
+     ],
+     "Supply Kit": [
+      "6_36:1c490"
+     ],
+     "Heal Drink": [
+      "6_36:1c4fc"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "item info",
+    "x": 372,
+    "y": 58,
+    "width": 240,
+    "height": 336,
+    "limit": "description: 4 lines",
+    "ids": {}
+   }
+  ],
+  "training_menu": [
+   {
+    "n": 1,
+    "element": "training list",
+    "x": 31,
+    "y": 122,
+    "width": 145,
+    "height": 145,
+    "limit": "list box width",
+    "ids": {
+     "Rest": [
+      "elf:1f3260"
+     ],
+     "STR Training": [
+      "6_36:03020",
+      "elf:1e4f78"
+     ],
+     "AGL Training": [
+      "6_36:030a0",
+      "elf:1e4f88"
+     ],
+     "DEX Training": [
+      "6_36:03120",
+      "elf:1e4f98"
+     ],
+     "INT Training": [
+      "6_36:031a0",
+      "elf:1e4fa8"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "element": "member info",
+    "x": 372,
+    "y": 58,
+    "width": 240,
+    "height": 336,
+    "limit": "labels are pictures",
+    "ids": {}
+   }
+  ]
+ }
+}

@@ -1,0 +1,226 @@
+@062b Member Status | Member Rooms
+0 Press the R1 button to switch to the next page of info.
+1 #How to Read the Screen
+2 *1* Member's name and gender
+3 *2* Member's portrait
+4 *3* Charm, personality, [Trust] and [SP]
+5 *4* Total [rank]
+6 *5* Training rank (T) and combat rank (M)
+7 *6* [Skill] value for each [type]
+8 *7* Skill level for each type
+9+10+11 *8* [Arts] learned and SP used // {t12}R2 button: switch to art details
+12 Skills that grow with the training you // chose are highlighted in orange.
+@062c Member Status 2 | Member Rooms
+0 Press the R1 button to switch to the next page of info.
+1 #How to Read the Screen
+2 *1* Armodyne model number and name
+3+4 *2* [Type], [spec], // {t12}[grade], Space OK / Not for space
+5 *3* Armodyne status values
+6 *4* Weapons and [parts] equipped
+7 *5* About the unit
+8 > [Armodyne Data]
+9 > [Member Data]
+10 This page is only shown when the member you chose is piloting a unit.
+@062d Hangar Screen | Hangar
+0 #How to Read the Screen
+1 Check the state of the Armodynes in the hangar. // Select a hangar to open the hangar menu.
+3 #Phase Info
+4 Shows the current phase.
+6 #Hangar Menu
+7 Give commands for each hangar.
+9 #Unit Info
+10+11 Check the unit's info. Press the // R1 button to switch the info.
+13 #Guide
+14 While choosing a hangar, you can: // □ button: view the carrier info // △ button: change sortie positions
+15 Explains the menu commands.
+@062e Hangar Screen 2 | Hangar
+0 About the Unit Info Panel
+1 - If there is an Armodyne in the hangar, the unit's info is shown.
+2 - If there is only a member in the hangar, the member's status is shown.
+3 - If the hangar is empty, nothing is shown.
+@062f Hangar Menu | Hangar
+1 #Equipment
+2 Change the equipment.
+4 #Change Crew
+5 Change the member who pilots it.
+7 #Swap Unit
+8 Change the unit in the [hangar].
+10 #View Unit
+11 Check how the unit looks and its state.
+13 #Change Emblem
+14 Change the emblem painted // on the unit.
+~363,107,515,124 Equipment
+~363,130,515,147 Change Crew
+~363,151,515,168 Swap Unit
+~363,173,515,190 View Unit
+~363,194,515,211 Change Emblem
+@0630 Equipment | Hangar
+0 #Equipment
+4 Weapon 1
+6 Weapon 2
+8 [Part] 1
+10 Part 2
+12 Part 3
+15 Part 4
+17 You can also equip shields as W1 and W2. // P1 to P4 are for parts that improve // the unit's performance.
+21 The number of parts you can equip // depends on the Armodyne's model.
+@0631 Change Crew and Swap Unit | Hangar
+0 #Change Crew
+1 Change who pilots the unit.
+2 - Choose a member from the [Member Rooms] who can pilot the Armodyne.
+3 - Place a member from the Member Rooms in an empty [hangar].
+4 - Take the member out of the Armodyne.
+5 #Swap Unit
+6 Swap the unit in the hangar.
+7 - Swap it for an Armodyne in [stock] that the crew member can pilot.
+8 - Place a unit from stock in an empty hangar.
+9 - Send the unit to stock.
+@0632 View Unit | Hangar
+0 Press the R1 button to switch to the next page of info.
+1 #How to Read the Screen
+2 *1* Armodyne model number and name
+3+4 *2* [Type], [spec], // {t12}[grade], Space OK / Not for space
+5 *3* Armodyne status values
+6 *4* Weapons and [parts] equipped
+7 *5* About the unit
+@0633 View Unit 2 | Hangar
+0 You can check the member's status. // Press the R1 button to switch to the next page of info.
+1 #How to Read the Screen
+2 *1* Member's name and gender
+3 *2* Member's portrait
+4 *3* Charm, personality, [Trust] and [SP]
+5 *4* Total [rank]
+6 *5* Training rank (T) and combat rank (M)
+7 *6* [Skill] value for each [type]
+8 *7* Skill level for each type
+9 *8* [Arts] learned and SP used
+10 > [Member Data]
+11 This page is only shown when a member is piloting the unit you chose.
+@0634 Change Emblem | Hangar
+0 You can change the emblem painted on the unit.
+1 Choose the emblem to use.
+5 Press the △ button to choose a letter // emblem, which paints any 2 letters // or numbers.
+7 More kinds of emblem become available // as you play on.
+@0635 Rearrange | Hangar
+0 Change where units are in the [hangar]. // Their places in the hangar are linked to // their places on the mission map.
+1 #How to Rearrange
+4>18 Choose the hangar to move. // The unit is shown on the map as // a marker that flashes quickly.
+7>18 Press up and down to choose where // to move it. // The new place is shown on the map // as a marker that flashes slowly.
+8+10>18 When you confirm, the two hangars // (and their places on the map) are // swapped.
+9 - Right stick: scroll the map
+11 You can change places on the map after // you choose a mission.
+12>18 Hangars over the sortie limit have a // red background. Units in hangars // shown in red do not sortie.
+@0636 Carrier Info | Hangar
+0 Press the R1 button to switch to the next page of info.
+1 #How to Read the Screen
+2 *1* Carrier model number and name
+3 *2* [Spec], Space OK / Not for space
+4 *3* Carrier status values
+5 *4* Carrier [parts] equipped
+6 *5* Description
+7 > [Carrier Data]
+8 > [Captain Data]
+@0637 Supply Screen | Supply
+0 Buy the supplies you need for missions, training and running your platoon.
+2 #Phase Info
+3 Shows the current phase.
+5 #Cr
+6 The funds you can use now.
+8 #Supply Menu
+9 Buy the supplies you need.
+11 #Guide
+12 Explains the menu commands.
+13 You need Cr for all supplies except recruiting members.
+@0638 Supply: Armodynes | Supply
+0 Buy Armodynes.
+1>18 First, choose the [hangar] // to place it in.
+2+3 - If a member is in the hangar, you // can only choose Armodynes that // the member can pilot.
+4 - If there is only an Armodyne in the // hangar, or the hangar is empty, you // can choose from all the Armodynes // available now.
+5 - Press the R1 button to switch // between the info of the Armodyne // you are buying and the one that is // there now, so you can compare them.
+@0639 Supply: Armodynes 2 | Supply
+0 When you choose an Armodyne to buy, you get the following choices.
+1 *Empty* [Hangar] */ No Armodyne*
+2 - Place it in that hangar.
+3 - Put the new Armodyne // in [stock].
+4 #Armodyne in the Hangar
+5 - Put the new Armodyne // in stock.
+6 - Put the Armodyne that is there // now in stock.
+7 - Return the Armodyne that is there // now.
+@063a Supply: Weapons and Parts | Supply
+0 Buy weapons and [parts] for Armodynes.
+2>18 First, choose the [hangar] of the // Armodyne that will be equipped // with the weapon or part.
+5 - You cannot choose a hangar with // no Armodyne in it.
+7 - Choose where to equip it, and buy // a weapon or part that fits.
+9 - You cannot buy weapons or parts // that do not suit the [type].
+11 - Press the R1 button to // switch the info.
+12 You get the following choices.
+13 - Equip (old one goes to [stock])
+14 - You cannot equip parts of the same // category at the same time.
+15 - Equip (old one is returned)
+16 - Put it in stock
+@063b Supply: Carrier Parts | Supply
+0 Buy carrier [parts].
+2>18 Choose where to equip it, and buy // a carrier part.
+7 You can equip only one part of the // same category. // If you choose the place of an old part // and equip a new one, the old part // is thrown away.
+9 You get the following choices.
+10 - Equip (old one is thrown away)
+11 - Put it in [stock]
+@063c Supply: Items | Supply
+0 Buy items for management and missions.
+1>18 The info of the selected item // is shown.
+2>18 Choose the item you want, and // set how many to buy.
+3 The number of the same item you can // [stock] is limited by the carrier's // "[supply limit]".
+6 For example, with a supply limit of 4, // you can stock up to 4 of the same // item at a time.
+@063d Recruit | Supply
+0 Take on new members who are applying now.
+1>18 Check the member's info.
+2>18 Choose the member you want.
+3>18 Choose where to place them.
+4 - Place them in the [Member Rooms]
+5 - Make them a [sub-member]
+6 You cannot place a new member in a // room that already has a member.
+7+8 The new members on offer do not change // until you clear a mission. // After you take one on, one more is added.
+@063e Stock Screen | Stock
+0 You can check the items you have in stock. // You can also return items in stock to turn them into funds.
+3>18 Choose the kind of supplies.
+5>18 Check the stock info.
+7>18 Choose the item to return.
+8>18 You are asked to confirm the return.
+12 It is a good idea to keep some // Armodynes in stock, ready for when // new members join.
+@063f Mission Info Screen | Mission Info
+0 Check the mission info.
+1 You can check the following.
+=344,122,413,139 ^Overview
+=416,122,488,139 ^Reward
+=491,122,562,139 ^[Fame]
+=344,142,413,159 ^Training
+=416,142,488,159 ^Sortie rules
+=491,142,562,159 ^Difficulty
+5 - On the Area Map, you can see the // info of the mission you selected.
+6 - After you decide on a mission, choose // Mission Info from the Setup menu to // see your units' places on the map too.
+7 Even after you decide on a mission, you // can go back to the World Map until you // end Setup. To check the places on the // map, enter the mission once and look at // the mission info.
+@0640 Settings Screen | Settings
+0 Change the game settings.
+1 #Sound
+4 Change the sound output.
+6 #Message Speed
+8 Change how fast messages appear.
+11 #Turn Speed
+13 Change how fast turns go by.
+15 #Command Mode
+17 Change when the game switches to // Command Mode.
+18 You can change the settings in the Setup // and training phases and in missions // ([Command Mode]).
+@0641 Sub-Members Screen | Sub-Members
+0 Reserve members who are not placed in the [Member Rooms] are called sub-members.
+1 Make a [main member] a sub-member // in cases like these.
+2 - The Member Rooms are full.
+3 - You do not want to raise their [rank] // for a while.
+4 *Discharge and Register as a* [Veteran]
+5 Discharge the member and register them // as a veteran with their current abilities.
+6 #Discharge
+7 Discharge the member.
+@0642 About Sub-Members | Sub-Members
+0 Notes on [Sub-Members]
+1+2 - To swap one with a [main member], first choose the [Member Rooms] // and then use Swap Member.
+3 - When you make a main member a sub-member, // their [Trust] goes down a little. // Trust does not go down if you make someone a sub-member // directly when you recruit them.
+4 - When you discharge someone from the Sub-Members menu, // your [Fame] changes depending on // the [rank] of the member discharged.

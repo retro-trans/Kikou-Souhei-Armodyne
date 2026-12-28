@@ -1,0 +1,203 @@
+@06f1 Supply Tool
+An Assist weapon.
+Equipment for resupplying Armodynes with ammunition.
+It is almost the same as the supply transport gear that civilians use with Armoloids.
+It holds ammunition, fuel and other supplies to match the equipment of the Armodynes in the operation.
+The supply tool has no ammunition of its own, so it cannot be resupplied. Also, because of how it is built, you cannot resupply yourself.
+@06f2 Stun Knuckle
+A special weapon that works on contact.
+It sends a high-voltage current into the enemy machine. It does almost no damage, but it causes some kind of malfunction in the Armodyne.
+Non-contact Assist weapons are now called Stun Guns, so the contact kind goes by the name of Stun Knuckle.
+The effect depends on the kind: lower accuracy, unable to use arts, unable to act and so on.
+@06f3 Stun Gun
+A special weapon that works without contact.
+It shoots a high-voltage spark that throws off electronic controls, causing some kind of malfunction in the Armodyne.
+It does almost no damage.
+If a different kind of Stun Gun or the like hits the same target, it causes a new malfunction, but the shock clears the previous one.
+The effect depends on the kind: lower evasion, unable to move, unable to use weapons and so on.
+@06f4 Missile Launcher
+A single-shot missile launcher for Armodynes.
+It fires guided missiles in the 200 to 300 mm class.
+The missiles track the target with infrared seekers and so on, so it can aim over obstacles and is very accurate.
+The blast from the powerful explosives inside is also severe.
+Cruise missiles are banned by the treaty, but these just barely avoid breaking it by having a short range.
+@06f5 Multi-Missile
+A multiple missile launcher for Armodynes.
+It fires several missiles or rockets of around 120 mm at the same time.
+They can fly in an arc, so it can target enemies over obstacles.
+Each one is not very accurate, but by scattering them over a wide area, it can attack several targets at once.
+Its attack power itself is not that high.
+@06f6 Grenade Launcher
+A mortar or howitzer for Armodynes.
+Its caliber is 240 to 360 mm.
+Its shells fly in an arc, so it can target enemies over obstacles.
+The shells burst on impact, so they can deal damage even without a direct hit, and can catch several enemies at once.
+Its area of attack is smaller than a multi-missile launcher's, but its shells are packed with powerful explosives and hit hard.
+In space, it is used as a missile launcher.
+@06f7 Shield
+A shield for Armodynes.
+It is like extra armor that you can carry.
+If an attack makes it unusable, you can simply switch to another, and you can choose a shield with the right defense attribute for each operation, so it is a good way to improve defense (which is hard to do with fitted armor).
+Besides composite shields that work against every attack attribute, there are some that specialize in one, such as snap-lock armor and spaced armor.
+It has little effect on attacks from the sides or behind, where a shield cannot easily block.
+@06f8 Captain
+A rookie Second Lieutenant at Suard Base of the NAS state army.
+At 13, he lost his parents when EES shot down a spaceplane (the Gloria Affair), and he and his sister Chris were taken in by their uncle, Joseph Dyson, a high-ranking officer. He joined the army out of gratitude to his uncle and anger at the incident, but lately he has been thinking of quitting.
+In his academy days, Ian Folsen, an exchange student from Mars, stayed at his home, so he knows more about how things are on Mars than most people on Earth.
+He rarely shows strong emotions, but has a passionate side deep down. Because of his position, he often acts calm.
+@06f9 Judith Anson
+From NAS. She works as an operator and assists the captain. Her rank is Sergeant Major. Like the captain, she is a rookie, and this is her first post. She is bright, with a good memory, but is also an optimist who can be a little naive.
+She once teamed up with the captain in simulation training, and has respected and admired him ever since.
+She is meticulous, and always takes care to keep the carrier, where the members live, comfortable. Because of that, the members are fond of her and call her "Mom", but she does not seem to like the name.
+@06fa Stan Fox
+From NAS. The platoon's carrier pilot. His rank is Warrant Officer.
+He was a year below the captain in high school, and happened to be assigned to the same platoon. He is flippant and sarcastic, and never minces words even with the captain, but in his heart he respects him.
+He is an excellent engineer and a hardcore machine fanatic. Armodynes are his favorite machines after carriers, and he knows a great deal about them. He thinks of a carrier full of Armodynes as his own collection box.
+@06fb Ian Folsen
+A Martian. The son of Councilman Folsen, a wealthy and powerful man on Mars. He came to Earth on a goodwill mission when Mars had little contact with it, and studied there for two years. He stayed at the home of the captain's uncle, and became close to the captain and Chris. After returning to Mars, he was strongly influenced by Voct's ideas, and became an officer of the MO Governor-General's Guard.
+His knowledge of Earth is being put to use in the MO's military activities. He did not realize it himself, but his studies abroad may well have been part of the MO's plan from the start.
+@06fc Lavia Milady
+A Martian. Commander of the MO Special Task Force, with the rank of Major General.
+She is a fastidious, perfect idealist, as if she were the MO's ideology in human form.
+Though a commander, she actively appears in the media, such as on G1, and also works as an evangelist who preaches the wonders of Mars and the MO.
+On the other hand, she has little understanding of Earth, and seems to think of its ideas and its people as unclean.
+She seems to have sworn her loyalty to Chief of Staff Darel, more than to Governor-General Voct.
+@06fd Black Wraith
+Real name unknown. A mercenary who always pilots a black machine and appears on the battlefield on the side of the anti-GU forces. He has often dealt great damage to the GU with his superb combat skills, and has spread fear among Central's Armoclads. That is how he got the name "Black Wraith" (a black ghost of the dead).
+His background is shrouded in mystery, but rumor has it that his hatred of the GU has to do with his father's death.
+@06fe Mulk Xecran
+A Martian. Vice commander of the MO Special Task Force. He leads a large unit himself, and is the central figure in the MO's day-to-day operations. His rank is Colonel.
+He flies in the Wilhelm, a purple Frammarion-class carrier. He is always calm and collected, and values logic. Many regions came under MO control through his strategies, and not only by fighting: he often took control by winning the trust of the local people.
+He has absolute trust in Governor-General Voct and the law of Mars, and is convinced that if the people of Earth accept it, both Earth and Mars will be happier.
+@06ff Lur Xecran
+A Martian. A genius who became a leader-class Armoclad of the MO Special Task Force at a very young age. She always acts together with her brother, and carries out his strategies. She pilots the Aquila-C, a purple prototype Armodyne.
+She has shown her full ability on Earth as well, and "Lur of the Purple Flame" has become a new threat to Central.
+Like all Martian Armoclads, she has trained to withstand Earth's 1G. But training alone is not enough to adapt, so they take a special drug called Adaptein to strengthen their muscles for a time.
+@0700 Baldus Voct
+The Governor-General of Mars. He is the son of Dr. Jean Voct, who devoted himself to the development and growth of Mars, and was supported by all its people as the "Father of Mars". After his father's death, the Martian government began to lose control. But when he became the new Governor-General at the young age of 20, the present system was completed, and Mars regained its order.
+He fears that the people of Earth will trample on the order of Mars, and after the arrival of a survey fleet from Earth, he decided to rule Earth under Martian law. He has the same intense charisma as his father, and his words have a strong effect on all who hear them.
+@0701 Myce Gary
+The director of Global 1. He appears on screen himself as an anchor, and is so hugely popular on Earth that some say he is better known than the GU President.
+The news programs he anchors, News 9 above all, have high ratings, and his casual and sometimes funny comments have a huge influence on public opinion.
+Thanks to that popularity, he has already been director for over ten years, and is sure to be re-elected this time, too.
+He works on the communications satellite G1, and hardly ever comes down to Earth. Besides broadcasting, he is said to be involved in G1's own research and development projects that use its low gravity.
+@0702 Jonathan Gilliam
+A GUCF officer, and in practice the central figure in command of Central. His rank is Colonel. From WES.
+He has resolved many conflicts since before the Mars Incident. He is full of justice and responsibility, and strongly hopes that the rule of the GU will bring order to the world. He has many devoted followers in the army, but because he is strict and tends to crush opposing views by force, some soldiers resent him.
+He never liked the way NAS behaved toward the GU, and was hostile to it. Once NAS came under MO control, he came to regard it even more fiercely as an enemy, as the MO's accomplice.
+@0703 Fary Rin
+An officer of Central, and captain of the 6th Independent Mobile Platoon.
+Her rank is Lieutenant. From EES.
+Central often recruits officers from the state armies as its own. She was an officer of the EES state army, too, and moved to the GUCF a few years ago.
+She is gentle and calm. She is not bound by the organization, and always puts people's happiness first in her work. She hopes to make a world where people do not have to fight. She left the state army because the conflict with NAS had made it more militaristic, and after the Mars Incident, she was the first in Central to volunteer for mobile platoon duty.
+It seems that she once had a special relationship with Colonel Gilliam.
+@0704 Aron Leve
+An Armoclad (Armodyne pilot) of the NAS state army, assigned to the captain's platoon.
+He is suited to Gunner or Sniper.
+He is a cool type who rarely shows his feelings, and says little. People often think that he is cold, and even his colleagues found him hard to approach. He clashes with Glen in particular because they are so different, and a casual word from Leve often sends Glen into a rage. But as they spend time in the captain's platoon, they come to respect each other, and become a great pair who cover each other's weak points in battle.
+His good looks make him popular with women, and that sometimes leads to trouble, even when he has no interest himself.
+@0705 Bill Glen
+An Armoclad (Armodyne pilot) of the NAS state army, assigned to the captain's platoon.
+He is suited to Fighter.
+He is a hot-blooded tough guy. He does not think too deeply, and often acts on his emotions. He sometimes comes across as rough, but at heart he is straightforward and honest, and many friends like him for it.
+He and Leve never quite got along and often clashed. But as they spend time in the captain's platoon, they come to respect each other, and become a great pair who cover each other's weak points in battle.
+He is so true to himself that he often acts in ways that seem selfish, so he may be a headache for his superiors.
+@0706 Nami Syura
+A civilian from EES.
+On Lanka Island, where the captain's platoon was in hiding, she used a Dina, an Assist machine left behind by Central, to help the islanders with repairs and construction.
+She is cheerful and liked by everyone. She has the talent to do anything well, but had not found what she was best suited to, and that troubled her. She was not born on the island: she visited it on a journey to find herself, fell in love with it, and settled there.
+She has no strong or weak points, so she can take on any job, depending on her captain. She will be able to adapt to whatever job the platoon needs.
+@0707 Jack Fogel
+A former Armoclad of Central. His old rank was Second Lieutenant.
+He is suited to Sniper.
+Two years ago, he led his unit as Armoclad leader in an operation to put down anti-government guerrillas, but because of a mistake by headquarters, everyone but him was killed. Feeling guilty for leading his comrades to their deaths, he disappeared without returning to the army. Unable to come to terms with it, he had been idling his days away on Lanka Island for about a year.
+The man who planned that operation was Colonel Gilliam, now the leader of Central, and he bears a grudge against him.
+@0708 Rick Monisky
+A civilian from EES.
+He is suited to Assist or Bomber.
+He is a chief researcher at the Stanovoy Cybernetics Laboratory, working on ECUs (electronic control units) for Armodynes.
+He is a boy genius who earned a doctorate in engineering at 16. He knows a lot about not only electronics, his main field, but science in general. He is also a first-class computer expert, and above all a hacker: in the world of the Underground Net, he is spoken of with respect as the "Archmage".
+In fact, to become a chief at the state laboratory, he changed his date of birth in the database, and passes himself off as 18.
+@0709 Daisy Changa
+An Armoclad of the AFS state army.
+She is suited to Fighter.
+At Sahara Base of the AFS state army, she was well known for a strong will that one would not guess from her beauty, and for Fighter skills that outdid the men's.
+The MO already ruled the south of AFS, and the north was struggling, too. Under the fierce attacks of anti-government guerrillas backed by the MO, her comrades fell one after another, and in the end even her commander, Lumumba, died protecting her. She lost her confidence and even thought of quitting the army, but decided to test herself once more in the captain's platoon.
+@070a Will Schmitt
+An Armoclad of Central's orbital troops (its space unit).
+He is suited to Gunner.
+His unit was wiped out in a battle with the MO. He and several other Armoclads drifted in space between life and death, but were rescued by G1's own troops, and survived thanks to treatment at a medical facility inside the G1 satellite.
+Schmitt had heard of the captain's exploits, and respected and admired him. He is overjoyed to have joined the captain's platoon by chance.
+Since his injury in space, he has felt as if other people's emotions were entering him. It is said that the comrades rescued with him showed the same symptoms.
+@070b Georg Jagen
+A mercenary from EES. He used to be an ordinary laborer.
+Even now, over 30 years after the GU was founded, middle-class laborers like him have not felt its benefits. Those who used to be poorer have caught up with them, and those who are richer seem to live just as they always have. That was because they were in the middle of society, but they could not accept it.
+They believed that their paradise was on Mars, which Milady described in such sweet words. They have given up on Earth, and long to go there.
+He has little combat experience, but he was always a skilled Armoloid worker, so his strength is not to be taken lightly.
+@070c Diff Maguit
+A Martian. His rank is Major.
+He is especially fastidious even among Martians, and has values close to those of Commander Milady.
+He is also so cruel and heartless that many in the MO loathe him, and Colonel Xecran secretly dislikes him, too.
+He is in charge of the new weapons development section, and often goes into battle himself in new weapons of his own design.
+He sometimes uses mercenaries from Earth for his operations, but in truth, he does not care for the people of Earth.
+@070d Albaro Banza
+A Martian. His rank is Major.
+He is in charge of the whole state of OCS. OCS accepted the MO's offer early on, and that was largely thanks to the persuasion of Major Banza.
+He was always calm and gentle, but as he dealt with the people of Earth, he became interested in them and their society, and came to try to understand Earth.
+Now he recognizes that Earth has good points that Mars does not, and has begun to think that forcing Martian law on it will not necessarily make it better.
+He uses mercenaries from Earth in his operations as much as possible, and treats them generously, too.
+@070e Mebyss Darel
+A Martian. Voct's Chief of Staff. His rank is Lieutenant General. He is a staff officer in name, but it could be said that he actually holds all the power in the MO. He carried out many operations and built many weapons that Voct knew nothing about.
+He has been at the center of the Martian government since the days of the first Governor-General Voct, and after Voct's death, he served as acting Governor-General for a time.
+After Baldus Voct took office, he looked after him in public and private as his close aide. But in truth, it was all a scheme to use Voct as he pleased and take the real power on Mars for himself.
+He planned to purify Earth by burning it to the ground, and then build a new world of superior Martian Citizens only.
+@070f Christella
+A student in NAS. The captain's sister.
+She is a perfectly ordinary girl, gentle and honest.
+When Ian Folsen, an exchange student from Mars, stayed at her home, she was drawn to him and grew to adore him.
+After the attack on Alaska, she was separated from the captain. As a relative of a high-ranking officer, she was important to the MO. The MO kept her under watch while outwardly treating her as an honored guest, and filled her head with how wonderful Martian ideas are, and how wrong the captain and the GU are. She came to believe it completely.
+In NAS at the time, biased reporting was an everyday thing, and she was not the only one: many people believed in the absolute righteousness of the MO.
+@0710 Stewart Somers
+An Armoclad of the NAS state army, assigned to the captain's platoon.
+He is suited to Gunner.
+He is a little timid, but has a strong sense of justice, and chose this path as a job where he could work for his hometown. But he only had disaster relief and peacekeeping in mind. Even after he became an Armoclad, he never imagined that he would fight in battles between Armodynes.
+In the attack on Alaska, he knew the fear of death. Even after he escaped with the captain and the others, he has nightmares about a purple Armodyne every night.
+He finds both Glen and Leve a little hard to deal with, but they both seem to think of him as a friend who is easy to get along with.
+@0711 Katharine Millis
+A civilian from NAS.
+She is suited to Bomber...?
+She is the daughter of the chairman of United Industry (UI), a giant company in NAS with the world's top share in Armoloids and Armodynes.
+Born into such a family, she led a sheltered life and knows little of the world. But that gave her a strong sense of justice, and it troubled her every day that the Armodynes her parents' company made were one cause of the chaos on Earth. One day, she heard her father and an MO officer talk about a plan to turn the people of Earth into Minors, and finally decided to run away from home.
+She is usually dreamy and hard to read, but once in a while she shows a flash of keen intelligence.
+@0712 Dennis Battley
+A civilian from EES, more or less.
+He is suited to Fighter.
+By day he works at an Armoloid parts shop in town. By night he is the leader of an Armodyne team called the "Thrashers", and enjoyed an illegal activity known as a "duel".
+A duel is something like a fight between Armodyne teams. His Thrashers were by far the strongest of the teams in the area. The local residents were afraid of them, and asked the captain's mobile platoon to get rid of them.
+He is short-tempered and reckless, but he also has a strong sense of duty, and never forgets a debt. His Armodyne skills, trained in duels, are the real thing.
+@0713 Antonio Mooty
+A civilian (entertainer) from WES.
+He is suited to Sniper or Assist.
+He is a popular artist, well known in WES.
+His biggest hit, "Pomeranian in Your Heart", reached ten million downloads. But since the Mars Incident, people talk mostly about Central and the MO. He was afraid of being forgotten, and he also believed that his songs have the power to move people's hearts. So he decided to join the war in an Armodyne and rid the world of fighting with the power of song.
+He is carefree and easily carried away. His cheerful nature puts the people around him at ease, but sometimes they find his friendliness annoying.
+@0714 Melvin/Calvin Sorn
+Martians. Their rank is Captain. The older brother is Melvin, the younger is Calvin.
+They are twin Armoclad officers who guard the Olympus communications base. The two are much alike, and show perfect teamwork in battle, too.
+Both are brilliant and highly skilled Armoclads, and were always at the top of their class in their student days. But they are a little twisted, and since they always looked down on others, they had few friends. The one person they could not look down on was Ian Folsen. He was one of their few friends, but deep down, they were jealous of him for always having the top grades and being popular as well.
+There is also a rumor that they were made with cloning technology.
+@0715 GU President
+From AFS. His name is Ray Balavia.
+In this, his sixth year as GU President, he had to face the Mars Incident, a crisis that threatened the very existence of the GU, as its leader.
+He is basically a gentle man, and does not like to solve things by force. When resolving conflicts, too, he asks those involved to talk again and again, looking for a way that both sides can accept.
+But with the economy and public order so slow to recover, people who want problems solved quickly criticize him as weak and indecisive.
+@0716 Colonel Dyson
+An officer of the NAS state army. His rank is Colonel. His first name is Joseph.
+He is the older brother of the captain's mother. At first he was on bad terms with Takuma, the captain's father, who was a journalist. That was because Takuma wrote many articles about the army's problems. But before long the two opened up to each other, and came to trade all kinds of information as far as their duties allowed. Takuma sometimes wrote articles based on what he learned from Dyson.
+After the captain's parents died in the accident, he took in the captain and Chris and treated them as family. For some reason, he seems to have felt responsible for their parents' deaths.
+@0717 Prof. Nemo
+A civilian from EES. His first name is Todd.
+He is the director of the state-run Stanovoy Cybernetics Laboratory in EES.
+He invented the myoelectric feedback system, which revolutionized the controls of Armoloids. It let operators feel as one with their Armodynes.
+The professor became famous, but later he published an eccentric paper and was driven out of academia. Now he is the director of a research facility in a remote region.
+He is quite an oddball. From his expression, it is impossible to tell whether he is serious or joking. For that reason, he often drags others into trouble, even though he means no harm.

@@ -1,0 +1,890 @@
+@0643 Veterans | Veterans
+0 A list of the members registered as veterans when they graduated or were // discharged from your platoon. Veterans can be used in Battle.
+1 #Registering
+2 You can use them to form teams in // Battle mode. These members are // registered as veterans.
+3 - Members who graduate and leave
+4 - Discharged [sub-members] you register
+5 #Removing
+6 You can register up to !50! veterans. // When the list is full, you need to // remove the members you no longer // need.
+@0644 Graduation | Graduation
+0 #What Is Graduation?
+1 A member whose total [rank] reaches !20! graduates from // your platoon and is assigned to headquarters.
+2 #When Members Graduate
+3 Once a member's total rank is 20, they graduate // automatically when you go on to the Setup phase.
+4 #What Happens at Graduation
+5 - The member is registered as a [veteran].
+6 - You receive Cr based on the abilities of the graduating member.
+7 - Your [Fame] goes up.
+8 - You can [stock] one of the graduating member's [arts] as an art book.
+9 Some of the members who join in the story stay with the platoon as advisors. // As you help members graduate, good things may even happen in management...?
+@0645 Mission Screen | Mission Overview
+0 #How to Read the Screen
+1 When a mission starts, an event is // shown first, then the victory and defeat // conditions, and then the turn begins. // You start in [Command Mode].
+3 #Message Window
+4 Shows what people say. // Pay attention: there may be hints // on how to win.
+6 #Victory / Defeat Conditions
+7 Shows the victory and defeat conditions. // Check the goal of the mission.
+@0646 Mission Screen 2 | Mission Overview
+1 #Mission Status
+2 Shows the turns passed, the current mode // and the captain's [CSP].
+7 #Icons
+10 △ button accepted
+11>34 [Command Mode] queued // Starts after the current // unit has acted
+15 #Turn Number
+16 Shown at the start of // each turn.
+@0647 Mission Screen 3 | Mission Overview
+1 #Terrain Info
+2 Shows the evade modifier and movement // cost of the terrain under the cursor.
+4 #Turn Order
+5 Shows the order in which // units act this turn.
+7 #Unit Info
+8 Shows the status of the selected unit.
+9 > [Unit Info Panel]
+@0648 Mission Cautions | Mission Overview
+0 - Missions have a time limit, counted in turns. // If you go over the limit, the mission fails.
+1 - Keep your units from being destroyed as far as you can. // If the carrier is destroyed, the mission fails. // It also fails if a certain number of units are destroyed. // When a unit is destroyed, its crew may be sent to a hospital after // the mission and leave the platoon. Members sent to a hospital // never come back, so be careful.
+2 - Watch how much [CSP] the captain has left. // CSP recovers a little every turn, but once it runs out, // you can no longer give orders to members or use items. // Keep some CSP in reserve for when it counts.
+@0649 Mission Cautions 2 | Mission Overview
+0 - Watch how much [SP] your units have left. // SP recovers a little every turn, but attacking, evading // and using [arts] during a mission all use it up. // Low SP means that a member is tired and has lost focus. // If you attack with low SP, your hit rate goes down. // In the same way, your evade rate goes down when attacked. // When SP is getting low, have the unit wait in a safe place // or use items to recover it quickly.
+@064a Mission Advice | Mission Overview
+0 #Advice
+1 [SP]
+2 Goes down when a unit attacks or is attacked. The higher it is, // the better the hit and evade rates. // Enemies have SP, too.
+3 *Personality*
+4 Members act differently depending on their personality.
+5 [Trust]
+6 When Trust is low, a member may ignore orders.
+7 [Linkage]
+8 When units with similar personalities target the same enemy, they may // attack together. The unit that links up does not use up its turn.
+9 *Lasting effects*
+10 Battles may leave lasting effects on units.
+11 [Merit]
+12 Combat merit goes up when an attack hits an enemy. Destroying // an enemy also raises SP and Trust.
+13 [Rank] up
+14 Members earn combat merit for what they do in a mission, such as // landing attacks or supplying units. When merit reaches 100, combat // rank goes up and merit returns to 0. // Members may learn [arts] when their rank goes up.
+15 Z.O.C.
+16 A zone that stops movement. A unit that enters a square next to an // enemy unit with range 1 has to stop there.
+@064b Victory / Defeat | Mission Overview
+0 #How to Read the Screen
+1 Meeting any one of the conditions // means victory or defeat.
+4 #Victory Condition Examples
+7 - Destroy all enemy units
+8 - Destroy the enemy carrier
+10 #Defeat Condition Examples
+11 - The turn limit is reached
+12 - Your carrier is destroyed
+15 - You have 2 units or fewer left, // not counting the carrier
+@064c Results Screen | Mission Overview
+0 #How to Read the Screen
+1 Results are divided into [Fame] and Cr.
+2 #Fame
+3 - Mission success // The Fame set for each // mission.
+6 - GU unit bonus // You get bonus Fame if you succeed // with GU [spec] units taking part and // not destroyed.
+7 - Member loss penalty // You lose Fame when a member is // sent to a hospital.
+10 - Total fame gained // The amount finally added to your Fame.
+@064d Results Screen 2 | Mission Overview
+0 #Rewards
+1 - *Success reward Cr* // The Cr reward set for each mission.
+=345,112,596,146 - *Total Cr gained* // The Cr finally added to your funds.
+4 - *Kill bonus* // Depends on how many enemies you // destroyed in the mission.
+7 - *Turns-left bonus* // Depends on how many turns were left // when the mission ended.
+8 - *Member pay* // Pays the members who sortied. // Members of a high [rank] ask for more, // and the more members you send out, // the more Cr you need.
+@064e Command Mode | Command Mode
+0 #How to Read the Screen
+2 #Cursor
+3 The current cursor position. // Press the L2 button to select // your units one after another.
+5 #Turn Order
+6 The order in [Active Mode].
+8 #Unit Info
+9 Shows the status of the selected unit.
+10 > [Unit Info Panel]
+12 #Mission Status
+14 #Range
+15 The current turn, mode and [CSP].
+16 The range of the priority weapon.
+18 #Terrain Info
+19 Shows the terrain under the cursor.
+@064f Terrain Info Panel | Command Mode
+0 #Terrain Info
+1 ^Terrain Info Panel
+2 Name and icon of the terrain
+3 Icons
+4 Height{t50}Height of the square
+5 Block{t50}Obstacles to attacks
+6 [Spec]{t50}Affects Move and Evade
+7 Move{t50}Movement needed to enter
+9 Evade{t50}Evade rate modifier
+=209,153,275,170 No entry
+=209,175,275,192 Grassland
+=209,197,275,214 Forest
+=209,219,275,236 Sea
+=209,241,275,258 Snowfield
+=209,263,275,280 Road
+10 - {B} [type] weapons and some others // are not affected by obstacles.
+11+12 - Press the L1 button to show or hide // the terrain info.
+13 - An Armodyne's spec changes its // evade rate and movement.
+~64,144,129,158 {s}Grassland
+~64,191,100,204 {s}Height
+~64,205,100,218 {s}Block
+~64,219,129,232 {s}Urban
+~64,233,100,246 {s}Move
+~64,247,100,260 {s}Evade
+~102,262,128,276 {s}Hide
+@0650 Turn Order Panel | Command Mode
+0 #Turn Order
+1 Shows the order in which units // act in [Active Mode].
+2+3 - Shows the order of up to // 7 units.
+4+5 - Platoon Info shows the order // of all your units.
+~129,125,208,143 A. Leve
+~129,164,208,182 !MO Sol. B!
+~129,203,208,221 S. Somers
+~129,242,208,260 !MO Sol. A!
+~129,281,208,299 N. Syura
+@0651 Unit Info Panel | Command Mode
+0 #Unit Info
+1 - The name of the priority weapon is shown in {g}green{k}.
+2+3 - With weapons in both hands, // press the □ button to switch the priority weapon.
+4 - The range shown is that of the priority weapon.
+=377,100,560,116 Total rank (merit)
+=432,119,540,134 Personality
+=432,137,540,152 Trust
+=432,156,540,171 Policy
+=105,120,200,135 Member's face
+=226,136,310,151 Member name
+=243,154,345,169 Unit name, type
+=100,250,166,265 }Move
+=196,250,264,265 }Armor
+=30,269,166,284 }Current HP / max HP
+=230,269,264,284 }SP
+=300,250,462,265 }Weapon 1 uses left
+=300,269,462,284 }Weapon 2 uses left
+~124,189,208,205 {s}Striker
+~276,189,317,205 {s}Rank
+~417,190,474,204 {s}Intercept
+~353,219,450,233 {s}Light Shield
+~353,206,434,215 {s}{g}Assault Gun
+=134,172,188,186 A. Leve
+@0652 General Commands | Command Mode
+0 #Active
+1 Ends [Command Mode] and goes on // to [Active Mode].
+2 #Platoon Info
+3 Check the platoon info.
+4 #Mission Info
+5 Check the mission info.
+6 #Suspend
+7 Suspend the mission.
+8 > [Suspend Save]
+9 - Press the ○ button on a square // with no unit on it to open the // General command menu.
+~91,137,235,154 Active
+~91,158,235,175 Platoon Info
+~91,179,235,196 Mission Info
+~91,200,235,217 Suspend
+~91,221,235,238 Retry
+~91,242,235,259 Manual
+~91,262,235,279 Settings
+@0653 General Commands 2 | Command Mode
+0 #Retry
+1 Stops this mission and returns to the // mission prep screen.
+2 #Manual
+3 Opens this manual.
+4 #Settings
+5 Change the settings.
+~366,137,510,154 Active
+~366,158,510,175 Platoon Info
+~366,179,510,196 Mission Info
+~366,200,510,217 Suspend
+~366,221,510,238 Retry
+~366,242,510,259 Manual
+~366,262,510,279 Settings
+@0654 Platoon Info | Command Mode
+0 #How to Read the Screen
+2 #Mission Status
+3 Shows the current mode, turn number // and [CSP].
+5 #Platoon List
+6 Choose the unit you want to check // from the list.
+8 #Member Status
+9 - Listed from the first unit to act.
+10 Check the member's status and // the unit's info.
+11 - The unit whose name is {p}purple{k} will be // the first of your units to act when // you go on to [Active Mode].
+@0655 Mission Info | Command Mode
+0 You can check the victory and defeat conditions as well as the mission info shown in management.
+1 #How to Read the Screen
+3 #Mission Status
+4 Shows the current mode, turn number // and [CSP].
+6 #Victory / Defeat Conditions
+7 Check the victory and defeat conditions.
+9 #Mission Info
+10 You can check the following.
+=344,304,413,321 ^Overview
+=416,304,488,321 ^Reward
+=491,304,562,321 ^[Fame]
+=344,324,413,341 ^Training
+=416,324,488,341 ^Sortie rules
+=491,324,562,341 ^Difficulty
+@0656 Retry | Command Mode
+0 #Retry
+1 Retry lets you start the current mission over from the beginning. // It returns you to just before the mission, the mission prep screen.
+2 - You advanced the wrong way.
+3 - You placed your units badly on the map.
+4 - The mission did not go as you hoped.
+5 Use it at times like these, when you want to start the mission over.
+6 There is no particular penalty for a retry.
+@0657 Unit Commands | Command Mode
+0 #Set Target
+1 Give the unit a target.
+2 #Policy
+3 Give the unit a policy to act on.
+4 #Member Info
+5 Check the info of the member // who pilots the selected unit.
+6 #Weapon Info
+7 When you select a unit
+8 - ○ button // Shows the unit command menu
+9 Check the selected unit's machine // and equipment.
+10 #Items
+11 - × button // Shows the squares on its route // (if a target is set)
+12 When you select the carrier, // the Items command appears.
+~97,133,188,150 Set Target
+~97,152,188,169 Policy
+~97,172,235,189 Member Info
+~97,191,235,208 Weapon Info
+@0658 Set Target | Command Mode
+1 #Route
+2 The straight route to the target point.
+4 #Relay Point
+5 - The first point where you press // ○ becomes a relay point
+6+7 - Then press ○ on a unit or // destination to set the target
+8 Press ○ twice on the same square to set // the target with no relay point.
+10 #Cursor
+11 - When you choose Set Target, a straight // route is shown from the unit // to the cursor.
+12 The current cursor position.
+14 #Range
+15 - If the unit you give orders to already // has a target, that target and route // are shown as well.
+16 The range of the selected unit.
+@0659 Set Target 2 | Command Mode
+0 - *Targeting a Unit* // If you set a unit as the target, // your unit follows it. // If the target is one of your own // units, your unit acts right after it.
+1+2 - *Relay Points* // You cannot use a unit as a relay point.
+4 #Target Info
+5 Shows the estimated hit rate against the // target unit, or how many turns it should // take to reach the target point.
+6 - If you set the selected unit itself // as the target, it waits where it is // or is entrusted with its target.
+@065a Policy | Command Mode
+0 You can set the policy from the unit // commands, and also when you decide // on a target.
+2 #Policy Menu 1
+3 The policy menu when you decide // on a target point (square).
+5 #Policy Menu 2
+6 The policy menu when you decide // on a target unit.
+7 The policy menu differs depending on // whether the target is a point or a unit.
+@065b Policy 2 | Command Mode
+0 ^#Policy
+1 Movement
+=231,69,314,87 On the way
+=321,69,420,87 Foes at target
+3 At the target
+4 ^#Rush
+5 Target first{t106}Move first
+6 Own choice
+7 Own choice
+8 ^#Evade
+9 Defense first
+10 Avoid foes{t90}Own choice
+11 Own choice
+12 ^#Pursuit
+13 Target first{t106}Attack first
+14 Own choice
+15 Attack first
+=43,171,118,188 ^*Hold/Defend*
+=127,171,222,188 Own choice
+17 Attack first
+18 Stop at target
+19 Attack if able
+=43,196,118,213 ^*Intercept*
+=127,196,222,213 Own choice
+21 Attack first
+22 Stop at target
+23 Attack first
+24 ^#Entrust
+25 Own choice
+26 Own choice
+27 Own choice
+28 Own choice
+29 - When you set a target point, the estimated number of turns to reach it is shown.
+30 - When you set a target unit, the name of the unit is shown.
+31 - When you set a target unit, you can choose from the following policies.
+=62,328,103,345 ^{s}Rush
+=106,328,145,345 ^{s}Evade
+=148,328,187,345 ^{s}Pursuit
+=190,328,229,345 ^{s}Entrust
+@065c Items: Mission | Command Mode
+0 Use mission items. Some affect a single unit, and others all units.
+1 #How to Read the Screen
+3 #Mission Status
+4 Shows the current mode, turn number // and [CSP].
+6 #Item List
+7 Shows item names, how many you have // and the CSP they use. // Choose from the items you can use.
+9 #Item Info
+10 You can check the following.
+11 You can use items only on maps where // the carrier can sortie.
+12 Name
+13 Category
+14 CSP used
+15 Effect
+@065d Items | Command Mode
+0 #Kinds of Mission Item
+1 There are the following kinds.
+2 - Raise or lower the [SP] of enemies or allies.
+3 #Items with a Limited Range
+4 - Repair and supply your units.
+5 - Recover the captain's [CSP].
+6 #How to Use Items
+7 Some items, such as the Supply Kit and // Repair Kit, can only be used on units // near the carrier. // When you choose an item with a limited // range, that range is shown around the // carrier, and the HP and SP gauges of // the units you can use it on flash. // You cannot use it on units whose // gauges do not flash.
+8>18 Choose Items from the carrier's // unit commands.
+9>18 Choose an item. // Some items show the range in which // they can be used.
+10>18 For items that affect one unit, choose // which unit to use it on.
+11>18 Confirm to use the item.
+@065e Member Info | Command Mode
+0 Press the R1 button to switch to the next page of info.
+1 #How to Read the Screen
+2 *1* Member's name and gender
+3 *2* Member's portrait
+4 *3* Charm, personality, [Trust] and [SP]
+5 *4* Total [rank]
+6 *5* Training rank (T) and combat rank (M)
+7 *6* [Skill] value for each [type]
+8 *7* Skill level for each type
+9+10+11 *8* [Arts] learned and SP used // {t12}R2 button: switch to art details
+@065f Member Info 2 | Command Mode
+0 Press the R1 button to switch to the next page of info.
+1 #How to Read the Screen
+2 *1* Armodyne model number and name
+3+4 *2* [Type], [spec], // {t12}[grade], Space OK / Not for space
+5 *3* Armodyne status values
+6 *4* Weapons and [parts] equipped
+7 *5* About the unit
+8 > [Armodyne Data]
+9 > [Member Data]
+@0660 Weapon Info | Command Mode
+1 #Weapon Info Menu
+2 Move the cursor to show each kind of // info in the info panel.
+3 #Unit
+4 About the unit
+5 #W1
+6 Equipped weapon
+7 #W2
+8 Equipped weapon
+9 #P1
+10 [Parts] info
+11 #P2
+12 Parts info
+13 #P3
+14 Parts info
+16 #Info Panel
+17 - The display is different when // you select your carrier.
+18 Shows the info of the weapon // chosen in the menu.
+=64,314,292,348 - Select an enemy unit to see its // weapon info.
+@0661 Active Mode | Active Mode
+0 #How to Read the Screen
+2 #Terrain Info
+3 Shows the terrain info.
+5 #Active Unit
+6 The unit that is acting now.
+8 #Icons
+9>34 △ button accepted
+11 [Command Mode] queued
+13 #Turn Order
+15 #Mission Status
+16 The order in Active Mode.
+17 Shows the current turn, mode // and [CSP].
+19 #Unit Info
+20 Shows the status of the selected unit.
+@0662 Active Mode Points | Active Mode
+0 *When* [Active Mode] *switches to* [Command Mode]
+1 - By default, at the start of every turn
+2 - When you press the △ button, as soon as the unit acting at that moment is done
+3 #Turn Order Example
+4>18 Press △ while Leve is acting.
+5>18 Command Mode stays queued // until Leve has finished.
+6>18 The game switches to Command // Mode before Guerrilla B acts.
+7>18 Choose Active from the Command // Mode menu.
+8>18 Active Mode resumes, starting with // Guerrilla B.
+~147,213,243,231 A. Leve
+~167,252,243,270 !Guerrilla B!
+~167,291,243,309 !Guerrilla E!
+~167,330,243,348 !Guerrilla C!
+@0663 Messages | Active Mode
+0 During missions, messages are shown as things happen.
+1 #Messages Shown on Units
+3 The attack missed
+4>87 Repaired with W1
+6 Attacked with W1
+7>87 Repaired with W2
+9 Attacked with W2
+11 HP recovered
+13 Damage taken
+14 [Linkage] occurred
+16>87 Supplied with W1
+17>87 Supplied with W2
+19 A lasting effect was // removed
+21 W1 ammo supplied
+22>94 The unit was destroyed
+24 W2 ammo supplied
+25 - ○○ and ○ are shown as numbers.
+@0664 Lasting Effects | Active Mode
+0 Armodyne weapons and [arts] can have effects on an enemy // that last for several turns.
+1 #Lasting Effect Icons
+3 ^#Hit -20
+4 Attack hit rate goes down by 20.
+6 ^#Hit -40
+7 Attack hit rate goes down by 40.
+9 ^#Evade -20
+10 Attack evade rate goes down by 20.
+12 ^#Evade -40
+13 Attack evade rate goes down by 40.
+=126,256,196,273 ^#W1 disabled
+=204,256,492,273 The weapon equipped as W1 cannot be used.
+=126,283,196,300 ^#W2 disabled
+=204,283,492,300 The weapon equipped as W2 cannot be used.
+19 ^#Can't attack
+20 The unit cannot attack.
+21 Some units, such as large weapons and carriers, cannot be given lasting effects.
+@0665 Lasting Effects 2 | Active Mode
+=119,70,190,88 ^#Move -10
+=197,70,456,88 The Armodyne's movement goes down by 10.
+2 ^[Arts] disabled
+3 Arts cannot be used.
+=118,124,192,142 ^[Linkage] disabled
+6 The unit cannot link up.
+8 ^#Can't move
+9 The unit cannot move.
+11 ^#Can't act
+12 The unit cannot do anything.
+14 ^[SP] *-10*
+15 SP goes down by 10 every turn.
+17 ^#HP -20
+18 HP goes down by 20 every turn.
+20 #Removing Effects
+21 - Effects wear off by themselves after several turns.
+22 - Use the {A} Assist weapon Recover Rod // to remove lasting effects at once.
+@0666 Mission Tips | Active Mode
+0 #Mission Checkpoints
+1 - Check the victory and defeat conditions carefully.
+2 - Check the whole mission map and where the enemies are.
+3 - Think about how to advance your units (your strategy).
+4 - Give your units targets and policies that fit your strategy.
+5 - When you have finished giving orders, go on to [Active Mode].
+6 - Press △ to go to [Command Mode] whenever you need to, and change your orders.
+7 - When a unit's [SP] or durability gets low, repair and supply it with an Assist unit, // or use items to recover it.
+8+9 - If [CSP] is low, you cannot respond when it counts. // Avoid needless orders and try to save your CSP.
+@0667 Battle Screen | Battle
+0 #How to Read the Screen
+2 #Icons
+3>34 △ button accepted
+4>34 [Command Mode] queued
+6 #Status 1
+7 The attacker's pilot name, attack [skill], // HP and [SP].
+9 #Status 2
+11 #Hit Modifiers
+12 The defender's pilot name, evade // skill, HP and SP.
+13 The attacker's hit modifiers.
+14 #Hit Rate
+17 #Evade Modifiers
+18 The hit rate worked out from the hit // and evade modifiers.
+19 The defender's evade modifiers.
+@0668 Hit and Evade | Battle
+0 #Hit Rate
+1 The final hit rate is worked out by adding up all the modifiers.
+2 ^#Affects Both Hit and Evade
+3 [Skill]
+4+5+6 Hit and Evade are worked out from the skill for the weapon's [type].
+7 [SP]
+8 The higher the SP, the more is added to Hit and Evade.
+9 #Arms
+10 Modified by the Armodyne itself and the weapon and [parts] used.
+11 #Lasting
+12 May be modified by lasting effects.
+13 ^#Attacker (Hit Modifiers)
+14 #Facing
+15 Modified by the defender's side: front, flank or rear.
+16 #Height
+17 The higher you are above the defender, the more is added to Hit.
+18 ^#Defender (Evade Modifiers)
+19 #Terrain
+20 Modified by the terrain the defender is on.
+21 #Block
+22 Modified by obstacles in the weapon's line of fire.
+@0669 Combat Rank and Damage | Battle
+0 *Combat* [Rank]
+1 A measure of a member's rank that shows how much they do in combat. // Successful attacks (repairing and supplying for {A}) earn [merit], and when merit reaches // 100, the rank goes up. // As combat rank goes up, members learn new [arts] and act more skillfully in missions.
+2 #Damage
+3 The final damage is worked out by adding up all the modifiers.
+4 *Attacker (damage modifiers)*: weapons have a damage [attribute].
+5 #ATK
+6 The attack power of the weapon.
+7 *Defender (defense modifiers)*: based on the weapon's attribute.
+8 #Armor attributes
+9 Modified by the armor attributes of the Armodyne.
+10 *Shield modifier* // *(frontal attacks only)*
+11 With a shield, modified by the shield's armor attributes.
+@066a Arts | Battle
+0 Members learn arts for use in battle during missions when their combat [rank] // goes up, or when you use the management item Art on them.
+1 #Art Examples
+2 ^#Name
+3 ^[SP] used
+4 ^Description
+5 Slayer P
+7+8+9 ATK is 130% against Pierce armor
+10 Dead Shot G
+12 ATK is 130% with G weapons
+13 Flanker DEX
+15 The higher the target's dexterity, the higher your ATK
+16 Feint AG
+18 Evade +30 against G weapons
+19 {s}Comrade Power
+21 The more allies on the map, the higher your ATK
+22 - Using an art uses up SP.
+23 - Members decide for themselves when to use arts.
+24 SP also affects Hit and Evade. If a member has used too many arts and is low on SP, // order them to wait or use an item to recover it.
+@066b Linkage | Battle
+0 #What Is Linkage?
+1 A "linkage" may occur when units fight during a mission. // In a linkage, 2 units attack one after the other. // The unit that attacks second does not use up its turn, and can still act when // its own turn comes. This means that a linked unit can attack *2 or more times* // in a single turn, which is a great advantage.
+2 #Conditions for a Linkage
+3 - Both units have the same target.
+4 - The target is within the attack range of both units.
+5 - The unit that links up has not acted yet.
+6 - The members have similar personalities...?
+7 - Members may use [arts] in a linkage, just as in normal battle.
+8 - Watch out, because enemies can link up as well.
+@066c Battle | Battle
+0 #What Is Battle?
+1 A mode in which you form a team of // [veterans] and fight the teams of // other players.
+2 #Battle Teams
+3 A battle team is made up of veterans // within the total [rank] and weapons // within the total cost (Cr) that are set // by the rules. // You choose the weapons from those // now in your [stock].
+4 You can also use veterans below rank // 20 in Battle. // However, members with a low combat // rank or intelligence may not notice // distant enemies, and may not move.
+@066d How to Battle | Battle
+0>18 Choose Battle from the start menu.
+1>18 Choose the rules from the list.
+2>18 Choose Team A / B, and load or create // the data for each team. // Team data can come from player data, // saved team data or system teams.
+3>18 To create team data, choose "New Team". // While you create a team, the [Hangar] // works in the same way as in story mode.
+4>18 Choose Save Team to save the team you created as team data.
+5>18 You cannot go on to battle if a team does not fit the rules you chose.
+6>18 After you choose Start Battle, choose the battle map, how to fight // (AI vs. AI or human) and the music to use.
+@066e Captain Data | Data
+0 #Captain Status
+1 #Captain
+2 Player's name
+3 [Fame]
+4 Fame you have earned
+5 #Cr
+6 Funds you can use now
+7 #CSP
+8 Current / max CSP
+9+11 [Main members] / // Main + [sub-members]
+10 #Members
+12 *Total* [rank]
+13 The captain is always rank 20
+14 #CSP
+15 The captain's spirit power. // It is used when the captain gives orders // in missions, talks during training, uses // items and so on.
+~53,140,262,153 {s}Captain: Alec Landau
+~53,153,262,166 {s}Fame: 142400{t92}Cr: 106795
+~53,166,262,179 {s}CSP: 99/99{t92}Members: 14/17
+~163,217,192,228 {s}Alec
+~175,229,214,240 {s}Landau
+~163,239,204,250 {s}CSP
+~163,249,204,260 {s}Fame
+~226,217,236,228 {s}M
+~104,297,134,309 {s}Rank
+@066f Member Data | Data
+0 Press the R1 button to switch to the next page of info.
+1 #Member Status
+2 *1* Member's name and gender
+3 *2* Member's portrait
+4 *3* Charm, personality, [Trust] and [SP]
+5 *4* Total [rank]
+6+7 *5* Training rank (T), combat rank (M) // {t12}and [merit] gauge
+8 *6* [Skill] value for each [type]
+9 *7* Skill level for each type
+10 *8* Lasting effects
+11+12+13 *9* [Arts] learned and SP used // {t12}R2 button: switch to art details
+@0670 Member Data 2 | Data
+0 #Status
+1 #Personality
+2 #Charm
+3 Affects relationships
+4>42 Puts their own safety first
+=346,102,382,118 {s}Careful
+5 #Personality
+6 Affects relationships and thinking
+7>42 Puts beating the enemy first
+=348,121,382,137 {s}*Bold*
+8 #Trust
+9 Trust in the captain
+10>42 Between Careful and Bold
+=348,141,382,157 {s}*Neutral*
+11 #Trust
+12 [SP]
+13 The member's spirit power. // The higher it is, the better they // do in battle and training.
+14>44 Low [CSP] cost, loyal to orders
+=348,196,384,212 {s}*Loyal*
+15 *Total* [rank]
+16 Training and combat combined
+17>44 High CSP cost, more disobedience
+=348,215,384,231 {s}*Hostile*
+18 #Training rank
+19 Rank for training
+20>44 Between Loyal and Hostile
+=348,235,384,251 {s}*Neutral*
+21 #Combat rank
+22 Rank for combat
+23 [Skill]
+24 Skill with each [type]
+25+28 Personality and Trust are shown as icons. // Even when two members have the same icon, // there may be subtle differences inside...
+26 [Arts] *learned*
+27 The arts a member can use. // They can learn up to 4 kinds.
+29 {s}*Lasting effects*
+30 Lasting effects of training
+@0671 Armodyne Data | Data
+0 #Armodyne Status
+1 *1* Armodyne model number and name
+2+3 *2* [Type], [spec], // {t12}[grade], Space OK / Not for space
+4 *3* Armodyne status values
+5 *4* Weapons and [parts] equipped
+6 *5* About the unit
+@0672 Armodyne Data 2 | Data
+0 #Armodyne Overview
+1 #Status
+2 [Type]
+3 The type (role) of // the Armodyne
+4 #HP
+5 The unit's durability. // Destroyed at !0!
+6 [Requires]
+7 [Skill] level needed
+8>42 How far it can move in 1 turn: // until the total movement cost // of the terrain reaches this
+=346,152,380,168 #Move
+9 [Spec]
+10 Units of the same model // differ a little by spec
+11>42 Height it can climb or drop, // from the current square
+=346,197,380,213 #Jump
+12 [Grade]
+13 Affects weapons it can // use and sortie maps
+14>42 The unit's hit modifier
+=346,226,380,242 #Hit
+15 *Space OK /* // *Not for space*
+16 Can it sortie on space maps?
+17>42 The unit's evade modifier
+=346,246,384,261 {s}*Evade*
+18>42 The unit's skill limit. // Higher skills are brought // down to this value
+=346,282,380,298 #Limit
+@0673 Armodyne Data 3 | Data
+0 #Armor
+1 #Weapons and Parts
+2 The armor [attributes] of the Armodyne. // Not shown when the value is "±0".
+3>35 Right hand
+4>35 Left hand
+6 Equipped [part]
+8 Equipped part
+9 #Ammo
+11 Equipped part
+12 Some units change how many times // a weapon can be used.
+14 Equipped part
+15 The number of parts that can be equipped // depends on the model.
+16 *Example* // With "Ammo x1.2", a weapon that // can be used 6 times can be used // 7 times. (Fractions are dropped.)
+@0674 Types and Weapons | Data
+0 #What Are Armodyne Types?
+1 One of the categories of Armodyne, which shows its role.
+2 There are 5 types: {G} Gunner, {F} Fighter, {S} Sniper, {A} Assist and {B} Bomber. // Each can use different weapons. // The higher a member's [skill] with a type, // the better they handle Armodynes of that type.
+3 #Armodyne Types and Weapons
+4 The weapons an Armodyne can use depend on its type. // Armodynes with more than one type can use the weapons of all their types. // Any type of Armodyne can use a shield.
+5 #Armodyne Grades and Weapons
+6 The grades are {M} (mini units), {N} (normal units) and {E} (enhanced units). // Some weapons cannot be used by Armodynes of certain grades.
+@0675 Weapon Data | Data
+0 #Weapon Overview
+1 *1* Weapon model number and name
+2 *2* [Skill] [type]
+3 *3* Weapon category
+4 *4* Damage type
+5 *5* [Grades] that can use it
+6 *6* Weapon status
+7 *7* Notes
+8 > [Damage Types]
+@0676 Weapon Data 2 | Data
+0 *Weapon and* [Part] *Status*
+1 #Assist Weapon Status
+2 *ATK*{t43}Damage dealt
+3 *Repair*{t49}HP recovered
+4 *Range*{t43}Distance it reaches
+5 *Supply*{t49}Ammo recovered
+6 *Range*{t44}Distance it reaches
+7>43 Squares that take // damage
+=51,149,86,165 #Area
+8 *Uses*{t44}Number of uses
+9 *Uses*{t43}Number of attacks
+10 *Hit*{t44}Hit modifier
+11 *Hit*{t43}Hit modifier
+12 *Evade*{t44}Evade modifier
+13 *Evade*{t43}Evade modifier
+14 {A} Assist units can use
+15 - weapons that cause lasting effects
+16 - equipment that repairs and supplies units
+17 in addition to shields.
+@0677 Shield and Part Data | Data
+0 #Shield and Part Overview
+1 #Shields
+2 *1* Model number and name
+3 *2* Category and [grades] that can use it
+4 *3* Shield status
+5 *4* Description
+6 #Parts
+7 *5* Model number and name
+8 *6* Category and grades that can use it
+9 *7* Description
+@0678 Shield and Part Data 2 | Data
+0 #Shield Status
+1 [Parts]
+2>42 Armor [attributes]: raises the // modifier for each attribute
+=50,111,86,127 #Armor
+3+4 There are all kinds of parts: some change // status values, some recover [SP], and // some help on certain terrain.
+5 *Uses*{t43}Number of times it can be used
+6 *Hit*{t43}Hit modifier
+7 You cannot equip parts of the same // category at the same time.
+8 *Evade*{t47}Evade modifier
+=386,206,500,223 Hit Chip 05
+=386,229,500,246 Hit Chip 10a
+=338,249,594,281 These parts are in the same category, // so you cannot equip both.
+@0679 About Attributes | Data
+0 #Attack Attributes
+1 Each Armodyne weapon has an attack attribute.
+2>24 *Pierce*{t44}Attribute of piercing and cutting damage
+3>24 *Impact*{t44}Attribute of blows and shock damage
+4>24 *Heat*{t44}Attribute of explosion and heat damage
+5 #Armor Attributes
+6 The attributes of the defender. They reduce or increase damage of the matching attack attribute.
+7>24 *Pierce*{t61}Armor against piercing and cutting damage
+8>24 *Impact*{t61}Armor against blows and shock damage
+9>24 *Heat*{t61}Armor against explosion and heat damage
+10 - Attack with weapons whose attribute the enemy is weak against to deal more damage.
+11 - Look at the enemy's attack attributes to choose which Armodynes to send forward.
+@067a Carrier Data | Data
+0 *Carrier and Carrier* [Part] *Overview*
+1 #Carrier
+2 *1* Model number and name
+3 *2* Space OK / Not for space
+4 *3* Carrier status
+5 *4* Equipped parts
+6 #Carrier Parts
+7 *5* Model number and name
+8 *6* Category
+9 *7* What the part does
+@067b Carrier Data 2 | Data
+0 #Carrier Status
+1 #HP
+2 The unit's durability. // Destroyed at !0!
+3 You cannot equip carrier [parts] of the // same category at the same time.
+4>86 How many of the same // item you can [stock]
+=50,146,128,162 {s}*Supply limit*
+5>28 Carrier Reinforce +1
+6 #Evade
+7 The unit's evade modifier
+8 Carrier Reinforce +2
+9 #Armor
+10 Armor [attributes]
+11 These parts are in the same category, // so you cannot equip both.
+12 #Rooms
+13 Number of [Member Rooms]
+14 [Hangar]
+15 Number of hangars
+@067c Rank | Data
+0 #Rank
+1 A measure of how a member stands. // A rank goes up when its merit reaches 100 or more.
+2 Training rank
+3 Goes up with training.
+4 Goes up when they deal damage to enemies in battle.
+5 Combat rank
+6 {A} also goes up by repairing and supplying.
+7 Total rank
+8 Training rank and combat rank combined.
+9 Members graduate when their total rank reaches 20.
+10 > [Graduation]
+11 #Merit
+12 Points given to a member for how well they do. // When merit reaches 100, the rank goes up by 1 and merit returns to 0. // In the member status, a merit gauge is shown below each rank gauge. // When the gauge is full, the rank goes up and the gauge is emptied.
+@067d Skill Level | Data
+0 [Skill] *Level*
+1 The level of skill with each Armodyne [type] (role). // The number of {bars} in the member status is the current level. // When a skill value reaches a certain point, the skill level goes up. // As skill levels go up, a member can pilot more kinds of Armodyne.
+2 Once a skill level is gained, it is not lost even if the skill value goes down.
+3 #Requirements
+4 The skill level a member needs to pilot an Armodyne. // A member can pilot it if the matching skill is at that level or higher. // Armodynes with more than one skill type have more than one requirement. // In that case, a member must meet all of them to pilot it.
+5 Example: // "Requires {G}3" means "Can be used at // {G} skill level 3 or higher".
+@067e Terrain | Data
+0 #Main Terrain
+1 Every square on a mission map has terrain info. // Some terrain affects how well an Armodyne evades attacks or how far it can move, // and some facilities repair units that wait on them. // Terrain modifiers may differ depending on the unit's [spec].
+2 #Terrain Examples (values are for Urban spec units)
+3>44 No entry
+4>44 Grassland
+5 Evade +5, Move -4
+6>44 Forest
+7 Evade +20, Move -6
+8>44 Sea
+9 Evade -40, Move -10
+10>44 Snowfield
+11 Evade -10, Move -5
+12>44 Sand
+13 Evade -20, Move -7
+14>44 Road
+15 Evade -5, Move -4
+@067f Spec | Data
+0 Armodynes of the same model come in different specs. // Each spec is affected by certain terrain in a different way.
+1 #Armodyne Specs and Effects
+=46,168,112,185 #Urban
+=121,161,425,193 The basic spec. // Affected by terrain in the basic way.
+=46,205,112,221 #GU
+=121,197,425,229 Evades less than others. Evade up in cities and on roads. // Bonus [Fame] at the end of a mission.
+=46,241,112,257 #Green
+=121,233,425,265 Evade up on grassland. // Evade down in cities and on roads.
+=46,277,112,293 #Forest
+=121,269,425,301 Evade up and lower movement cost in forest and bush. // Evade up on grassland. Evade down on sand.
+=46,313,112,329 #Desert
+=121,305,425,337 Evade up and lower movement cost on sand and wasteland. // Evade down on grassland and in bush and forest.
+=46,349,112,365 #Snow
+=121,341,425,373 Evade up and lower movement cost on snow and the Moon. // Evade down on ground and in forest.
+@0680 Character | Data
+0 Each member has a hidden character. // It can cause events during the training phase.
+1 #Character
+2 A trait that each member has. Different characters cause different events.
+3 *Links with* [Management Events]
+4 Members want to show their character. // This feeling grows or fades depending on how the captain treats them. // When it grows past a certain point, their character is awakened and an event happens.
+5 Events happen...
+6 - when you "Talk" in the training phase
+7 - when one training session ends
+@0681 Fame | Data
+0 You, the captain of the platoon, have a status called Fame.
+1 #What Is Fame?
+2 How the public and GU headquarters rate your platoon. It rises and falls with what you do. // When your Fame is high, members with high abilities apply to join. // You may also find a wider choice of supplies.
+3 #What Raises Fame
+4 #What Lowers Fame
+5 - Clearing a mission
+6 - Dropping a mission
+7 - Raising a member until they graduate
+8 - A member being sent to a hospital
+9 - [Management events]
+10 - Management events
+@0682 Trust | Data
+0 Members have a status that shows their [Trust] in the captain. // An icon shows their current level of Trust.
+=80,111,116,127 {s}Loyal
+=152,111,188,127 {s}Hostile
+=225,111,260,127 {s}Neutral
+2 When Trust is low, it takes more [CSP] to give a member orders in a mission. // They also disobey orders more often during missions.
+3 #What Raises Trust
+4 #What Lowers Trust
+5 - Destroying enemies in missions
+6 - Their [rank] going up
+7 - "Talk" during training
+8 - Not sortieing while a [main member]
+9 - Using items on them
+10 - Being moved from main member // to [sub-member]
+@0683 SP | Data
+0 Members have a status called SP // (spirit power) that shows their focus // and motivation. SP affects hit and evade // rates in missions, and training results.
+1 #What Recovers SP
+2 - Using items
+3 - The start of a turn in a mission
+4 #What Uses SP
+5 - Attacking or being attacked in a mission
+6 - Being destroyed in a mission
+7 - Training
+8 - Using [arts]

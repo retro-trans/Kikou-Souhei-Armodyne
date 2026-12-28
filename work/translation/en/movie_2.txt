@@ -1,0 +1,31 @@
+# Movie 2 (opening narration).  first-last frame, then the English; " / " breaks the line.
+139-300 In the middle of the 21st century, / humanity launched a plan to settle Mars.
+310-463 Many people, full of hope, / set out for this new world.
+522-765 In those same years, to avert a world war / born of a clash between two great powers,
+772-987 the world became one / under the government of the Global Union.
+994-1216 Under the arms treaty that came with the GU, / most of the old weapons of invasion disappeared.
+1222-1357 People pictured a new world / without war.
+1373-1444 But that hope was short-lived.
+1508-1767 The economic turmoil that followed unification, / the friction between the states...
+1774-2067 ...and the rise of anti-government forces / were enough to remind people / that they needed power.
+2128-2536 Against this background, a new "humane weapon" / appeared to protect the order of the world.
+2537-2898 It was the Armodyne, an armored soldier adapted / from the humanoid work machines used on Mars.
+2905-3088 In the blink of an eye, / Armodynes spread around the world.
+3093-3377 But ironically, the spread / of this "humane weapon" would plunge / the world into bottomless chaos.
+3404-3597 Meanwhile, the turmoil on Earth / forced cutbacks / in the plan to settle Mars...
+3598-3736 ...until the Global Union / declared what was in effect its end.
+3746-3986 The settlers of Mars, / already several million strong, / had no choice but to survive on their own.
+4021-4150 They joined together / and boldly faced their hardships.
+4155-4284 And with the scientist Dr. Voct / as its leader, Mars...
+4285-4408 ...built up outstanding science / and a highly disciplined society.
+4421-4533 Half a century after the settlement began,
+4542-4771 Mars had developed in its own way, / apart from an Earth still in chaos.
+4815-5141 At this point, Earth proposed / to the government of the Martian Commonwealth / that the halted settlement of Mars be resumed.
+5146-5340 Earth believed that this was the only way / to save itself from its plight.
+5347-5500 But the Martian government / began to sense a danger in this offer:
+5511-5627 that Earth might be trying / to get its hands on Mars.
+5687-5822 GC 30. / The NAS, one of the states of the GU...
+5829-6071 ...sent a survey fleet / to negotiate directly with Mars, / which refused to take in settlers.
+6079-6181 The Martian government saw this as an invasion.
+6193-6371 It drove off the survey team / and sent an assault fleet to Earth.
+6445-6611 fade 6597-6620 And now the Martian fleet / was nearing the end / of its voyage to Earth...

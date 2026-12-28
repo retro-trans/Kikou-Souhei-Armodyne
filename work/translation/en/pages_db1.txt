@@ -1,0 +1,192 @@
+@069d Blaze
+The FD03 series was originally built for civilian use, and became a military model with added armor and other changes. It is easy to handle and cost-effective, so it is widely used in every state to keep the peace and to train beginner Armoclads.
+It is light, with high mobility and evasion, and suits scouting missions on the battlefield. But its low durability makes it a shaky choice for the front line of a battle between Armodynes.
+@069e Kong
+The Fighter type of the FD03 series. It is used around the world for guard duty and riot control.
+Since the series was originally built for civilian use, it is very easy to handle, and even a complete amateur can master its normal movements within an hour. On the other hand, the machine cannot reproduce the advanced techniques of a high-ranking Armoclad.
+@069f Dina
+The Assist type of the FD03 series. It is the closest of the series to the original civilian model, and could even be called a civilian machine with a little extra armor on the front.
+It is used widely all over the world, but ironically, the EES state army has not adopted it. That seems to be because the civilian version is too common within the state.
+@06a0 Sturm
+A small machine by Eizenbein, a company that specializes in highly durable machines.
+It has the high mobility typical of small machines plus high durability, and its uses range from guarding cities to military operations. It is an excellent machine that will serve you for a long time.
+Few Earth-made machines that can operate in space can also be used by Armoclads with low skill levels, which makes it valuable.
+@06a1 Drang
+The Fighter type of the Pzs11.
+It is very durable for a small machine, good enough to hold up in real close combat.
+It will show its true worth in rugged mountains, where its jumping power comes alive, and when infiltrating narrow facilities that only small machines can enter.
+@06a2 MM04
+The MM04 was developed purely as an Assist machine. Every part of its structure is specialized for that role, which gives it high durability for its size and the capacity to carry plenty of supplies without giving up mobility.
+However, this has affected the controls, and it takes skill to handle well. Molotov does not give its machines names, but its headlights look like a frog's eyes, so it is sometimes called the "Frog".
+@06a3 Medic
+A hybrid that gives a small Gunner machine the functions of an Assist.
+It keeps the high evasion typical of small machines, but as an Assist it performs below the others in its class.
+You need levels in both Gunner and Assist to use it, but neither is very high, so even a rookie can soon handle it with some training. Before sending it to the front, raise its HP a little with reinforcement parts.
+@06a4 Ogre-G
+An old model. It strongly retains the design of the days when Armoloids were first converted for combat as Armodynes.
+Its mobility, Hit, Evade and so on are low across the board compared to current machines.
+However, it inherited good handling from the Armoloid, so it has the advantage that even an Armoclad with a low skill level can use it.
+@06a5 Ogre-F
+The Fighter type of the T12. An old model.
+It is a simple variant of the basic G type, with slightly stronger armor, shoulder and chest bumpers and a head cover. But it was this "Ogre" series that first introduced the idea of the "Fighter", a machine for close combat.
+It is a monument to an age when the role of the Armodyne was shifting from fighting old weapons to fighting other Armodynes.
+@06a6 Ogre-S
+The Sniper type of the T12. An old model.
+The T12 "Ogre" series was once in use all over the world. Even now that Dulan has stopped making it, many guerrillas and anti-government groups keep repairing, modifying and using it.
+It has plenty of room for upgrades, and with the right modifications, it can even be made to match the newest models.
+@06a7 Striker
+Over ten years have passed since the first R67, and it is now in its second version, but it is still a famous machine that serves as the mainstay of Central and many state armies.
+It is well balanced overall, and its strong anti-pierce armor protects the Armoclad from many weapons.
+@06a8 Charger
+The Fighter type of the R67.
+Fighter and Gunner types have multi-eye cameras in the head visor, which give a wide field of view and depth perception. The R67 has them not only in front but on both sides, too: six cameras in all, giving an even wider view on the Armoclad's head-mounted display.
+@06a9 Hunter
+The Sniper type of the R67. A well-balanced machine.
+To secure high stability, Sniper types have less mobility than the others. When moving with other types, watch out for the difference in movement.
+The R67 series needs skill level 3, so it is hard for rookies to use, but learning to handle one makes a good goal for their training.
+@06aa Schlag
+A mid-size machine by Eizenbein, which develops highly durable machines.
+This series was designed with battles against Fighter types in mind, and every type is durable enough to hold up in close combat.
+On the other hand, its mobility and evasion are poor, and it is a little weak against sniping from long range.
+@06ab Faust
+The Fighter type of the Pzw22.
+A Fighter built with battles against other Fighters in mind.
+Its huge shoulder parts deliver heavy blows, and its silhouette is overwhelmingly intimidating to anyone who faces it.
+Its head was set low to begin with, and a face guard was added on top of that, so its field of view is narrow.
+@06ac Welfer
+The Sniper type of the Pzw22.
+Since the machines in this series are stable by design, the Sniper type has the same mobility as the others.
+Like other machines that can be used in space, it has attitude control thrusters all over, and can operate in space just by swapping its jet unit for a rocket unit.
+It is hard to handle, and needs skill level 4.
+@06ad MB02
+A Bomber made in EES.
+The Bomber concept was born only in recent years, and few models are known to exist. The MB02 is the very first Bomber type. To secure its special structure, many other aspects of its performance were sacrificed. But the weapons it can carry are powerful enough to make up for that, and some say that it violates the treaties.
+@06ae Klutz
+A Bomber made in NAS.
+NAS was developing a Bomber, too, to compete with EES. The work went to the well-regarded UI, and the finished KR42 was several steps above the EES machine.
+Besides a mono camera eye for long-range attacks, Bombers carry many vetronics devices for accurate arcing and guided fire. For that reason, the Armoclad who uses one needs advanced knowledge, too.
+@06af Tricorn
+A hybrid, rare among Earth-made machines, that is both a Gunner and a Sniper. Its basic structure is that of UI's R67 series.
+Its distinctive head has a large mono camera eye for long-range fire, with multi-camera eyes for close combat on both sides.
+It takes a skill level of 3 in both Gunner and Sniper to use.
+@06b0 Viper
+A hybrid that is both a Fighter and a Sniper.
+To get a field of view that suits both close-range Fighters and long-range Snipers, it uses an unusual solution: several large camera eyes with telescopic vision. This is what gave it its unique looks.
+It takes a skill level of 3 in both Fighter and Sniper to use.
+@06b1 Bishop
+An experimental machine developed by a maker in SAS that saw a demand for Bombers.
+Because it was given two completely different functions, its performance is a little low considering how hard it is to use.
+But Assist types tend to have low HP, so in recent years some units have come to favor it as an Assist with high durability.
+@06b2 Phantom
+The Gunner type of the HA-25, a new series from WES that rolled out after the Mars Incident.
+The basic plan had been under way for years, but it was completed with a new concept, using technology from captured Martian machines.
+It is extraordinarily light and mobile for its size, and should do well in surprise attacks such as hit-and-run. Central has adopted it as its next main machine, too.
+@06b3 Eidolon
+The Fighter type of the new HA-25. It boasts high mobility.
+Even against long-range Sniper attacks, a Fighter's weak point, it can keep damage to a minimum by closing in quickly to strike.
+In exchange for this performance, the HA-25 series requires a high skill level of 4.
+@06b4 Specter
+The Sniper type of the new HA-25.
+It falls behind the other types, but its mobility is outstanding for a Sniper. It is hard to draw into close combat, and even when attacked, its high evasion lets it dodge.
+The HA-25 has many strong points, with raised durability as well as high mobility. But its armor has no useful attribute, and it can only carry as much ammunition as an M-grade machine.
+@06b5 Chevalier
+A new Gunner developed with Martian technology in NAS while it was under MO control.
+It takes the basic structure of the Aquila and gains high accuracy from UI's engineering, which makes it an aggressive machine.
+Its unique controls are not for everyone, but an Armoclad who can use it will bring out 100% of its abilities.
+@06b6 Myrmidon
+A new machine developed with Martian technology. The concept is the same as the R72, but strictly speaking it is a Fighter from a different line.
+It has the high performance of the Aquila it is based on, along with the well-known balance of UI's R67, and every part was strengthened on top of that.
+It is one of the strongest normal-type Armodynes, past or present.
+@06b7 Assassin
+A new machine developed with Martian technology. The concept is the same as the R72, but it is a Sniper from a different line.
+The MO seems to have hoped that this series would win back its control of Earth. But development took time, and by the time it finally rolled out, the GU had already begun its operation to retake NAS.
+If this machine had been ready before the attack on Korat, the war might have gone differently.
+@06b8 Adamant
+An Assist machine with astonishing defense and durability.
+Assist machines normally need to run around the battlefield quickly, so they are made light and small. But this one is the exact opposite: it hardly moves, and machines in need of repair come to it instead. The Adamant is a moving stronghold.
+Because of its weight, its movement and jumping power are extremely low, and it takes high skill to use.
+@06b9 Night Wing
+A high-performance hybrid of Gunner and Fighter types, shrouded in mystery.
+It combines the features of Martian and Earth machines, but neither its maker nor its purpose is known. All that is clear is that a person or group called "Metraon" is involved.
+Its performance is high in every way, but for that reason, it takes extremely high skill to use.
+@06ba Corvett
+A high-performance Bomber.
+The Bomber concept is still young, but its design was refined in no time at all. This machine was developed by HC, the maker of the high-performance HA-25 series, and could be called the definitive Bomber of today. Along with high durability and defense, it carries plenty of ammunition, and both its Hit and Evade are excellent.
+Like all high-performance machines, it takes high skill to use.
+@06bb Lyra
+The Gunner type of the AW08, a small Martian machine.
+It is the most common machine on Mars, used for keeping the peace. It can even enter and operate in the living areas (underground facilities) of the cramped Martian colonies.
+The Armoloid, the forerunner of the Armodyne, was invented on Mars, so Martian Armodynes are several years ahead of those on Earth.
+@06bc Lynx
+The Fighter type of the AW08, a small Martian machine.
+Martian anti-government groups sometimes use work Armoloids for sabotage, too. Fighters are an effective way to stop them while keeping damage to the colony low.
+It is a bit larger than small Earth machines, and its Evade is low. In return, it is durable, with a slight advantage in Hit.
+Its armor has the anti-heat attribute, to counter the laser weapons often used on Mars.
+@06bd Libra
+The Assist type of the AW08, a small Martian machine. The large crane jutting out from its head is its main feature.
+Martian Armodynes are basically developed with space combat in mind as well. The AW08 series can be used at skill level 1, so it makes a good space machine for low-level rookies.
+Central also treats captured units as an official model.
+@06be Aries
+A new small machine from Mars.
+Though small, it is as durable as Earth's R67 series, and seems to have been designed with battles between Armodynes in mind.
+Its chest, with a unique design like a shark's head, has anti-blunt armor. The main multi-eye camera is inside the slit that looks like a mouth, with sub-cameras around it.
+@06bf Alioth
+The Fighter type of the AW11, a series of small, durable machines.
+Its drawbacks are slightly poor movement and, because it is small, some limits on the weapons it can use. But in a fight between small machines, its power is overwhelming.
+Its chest design is very different from the Aries, the G type. The camera eye slit, which weakens the armor, was removed.
+@06c0 Walus
+The MO noticed that Martian machines are generally weak in underwater combat.
+So along with modifying its existing machines, it ordered the engineers of Selwin in OCS, which it controlled at the time, to develop an Armodyne specialized for fighting underwater. The Walus was the first. Its design is based on a sea creature, and at first glance its face looks like one, but the slit that looks like a mouth holds a multi-camera.
+@06c1 Siren
+The second machine from the MO's underwater Armodyne project.
+It belongs to a different series than the Walus, but both share the basic structure of the Martian AW11.
+This one is modeled on an underwater survey ship.
+Both have an overwhelming advantage in underwater combat, but on the other hand, their mobility on land dropped drastically.
+@06c2 Lupus
+A high-performance machine that is both a Gunner and an Assist.
+It performs as well as the R67G as a Gunner and can also be used as an Assist, which shows how advanced Martian technology is.
+It is fine to use it simply as a durable Assist. However, it takes a skill of 3 in both, so the member who uses it needs suitable training.
+@06c3 Aquila
+The hybrid Gunner-Fighter type of the AW20, a high-performance Martian machine.
+It is the first mid-size Martian Armodyne, and its combat strength stood out among the Armodynes of its day. Its curved form shows both the beauty of its design and the high level of Martian technology.
+Mass production of this machine dramatically raised the strength of the MO.
+@06c4 Aquila-C
+The prototype of the AW20 Aquila.
+After the AW20 went into mass production, it was used as Lur Xecran's own captain's unit.
+Its performance is slightly higher than the production model in several ways. It was too hard for ordinary soldiers to use, so the production model gave up a little performance to be easier to handle.
+Also, the distinctive large antenna on its head was not needed on Earth, so it was removed from the production model.
+@06c5 Cygnus
+The hybrid Gunner-Sniper type of the AW20, a high-performance Martian machine.
+Judging from the timing of its rollout, some think that this series had already been designed on Mars with the conquest of Earth in view.
+But for lack of information about Earth's terrain, it could not deliver the performance expected, especially in mobility. The low mobility of the Cygnus in particular is a shame, considering how good it is otherwise.
+@06c6 Hydra
+A hybrid Bomber-Sniper machine from Mars.
+The Bomber concept had reached Mars, too, and this model seems to have been designed there in advance.
+It came a little later than the mass-produced AW20, but many of them were sent into operations on Earth.
+The skill it takes is a bit high, but no other hybrid is specialized in long-range attacks as both Sniper and Bomber. If you can master it, you can expect great results.
+@06c7 Auriga
+A high-performance Martian machine. A hybrid of Gunner and Fighter.
+It is a direct descendant of the AW20 Aquila. The Aquila's combat data from Earth was used to raise its durability and mobility.
+Its body is mostly curves like the Aquila, but its looks seem to show the influence of Earth machines. It seems that around this time, both Earth and Mars were trying to adopt the strong points of the other side's weapons.
+@06c8 Auriga-C
+The captain's version of the AW22 Auriga.
+There are two models in different colors, the Auriga CG and CS, used as the personal machines of the Sorn brothers of the MO.
+It performs better than the normal version, but it is also extremely demanding to use.
+The projections on its head and back may be vetronics devices, but they look very much like decoration, and some say that they were added to suit the Sorn brothers' tastes.
+@06c9 Mizar
+A high-performance Martian machine that can equip Gunner and Bomber weapons.
+It normally sticks to long-range support with its Bomber weapons, but if an enemy gets close, it can protect itself with its Gunner weapons.
+It lost out to the Hydra, so the plan to mass-produce it was dropped at first. But Darel, seeing the war on Earth turn for the worse, revived the plan, and it was ready just in time to meet the captain's platoon.
+@06ca Taurus
+A high-performance Martian machine, a hybrid that can equip Fighter and Sniper weapons.
+It was the last model made under Voct's rule. Its design makes full use of the latest Martian technology, and it achieved amazing durability with hardly any sacrifice in performance.
+Its lines are close to the AW20, a favorite among Armoclads, and it is a truly Martian machine.
+@06cb Wasp-G
+An unmanned space fighter.
+It is an old weapon, used mainly to guard important orbital facilities such as G1. As space Armodynes became common, places like G1 stopped using it, but it is cheap to make and needs no crew, so it is still in service at private space plants and so on.
+The G type has a 30 mm laser cannon on its arm. It has high mobility but thin armor, and is by no means a powerful weapon.
+@06cc Wasp-S
+An unmanned space fighter.
+A long-range support version of the RA22 with an 80 mm cannon on its arm.
+The RA22 was only meant to guard space facilities, but with stronger weapons, it came to be used against Armodynes, too.
+The Wasp-S got not only new equipment but also a new AI made for sniping. It moves as well as the G type, so if you make an enemy of one, its quick movements and long-range attacks will toy with you.

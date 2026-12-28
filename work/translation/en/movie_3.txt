@@ -1,0 +1,103 @@
+# Movie 3 (ending and staff credits).  Subtitles as in movie_2.txt.
+210-312 Voct gave his life in what he did, / and through it people learned the truth.
+332-515 With G1 destroyed, / people came to see their world / with their own eyes.
+530-849 fade 718-749 Most of them must have learned / for the first time / what had been happening in this world.
+955-1129 In GC 33, the conflict / between Mars and Earth / finally came to an end.
+1150-1270 Mars was granted self-government once more, / as a state of the Global Union...
+1283-1433 ...and people could again move / between Earth and Mars.
+1443-1540 But this does not mean / that everything has been solved.
+1541-1685 Earth and Mars / both still have problems / left in their societies.
+1686-1817 fade 1795-1831 Free exchange will bring new problems, too.
+1906-1989 But we must have learned something / from this battle.
+1990-2248 How hard it is for people / to understand each other in this world, / where so many values exist together.
+2249-2362 ...No, perhaps in the true sense / it is impossible.
+2363-2581 An effort to understand each other / can easily turn into pressure / to make others understand...
+2582-2697 fade 2679-2709 That is what caused this last conflict.
+2726-2811 Now that we know this, humanity's...
+2812-2915 ...and our own / true test will begin.
+2923-2990 We must keep on fighting...
+2991-3050 ...against the enemy that is our own stubbornness.
+3087-3161 To Ian Folsen, Governor of Mars
+3613-3713 Aron Leve became captain / of a GUCF independent mobile platoon, / and is hard at work on his missions.
+3725-3848 His cool judgment / has led many problems to a solution.
+4003-4112 Bill Glen and Daisy Changa / now train the GUCF's new recruits, / and they make a good pair.
+4128-4235 Their training is strict, / but many recruits seem to look up to them.
+4393-4505 Nami Syura went back to her island.
+4520-4626 She says the days she spent with so many friends / gave her pride and confidence.
+4783-4908 Jack Fogel left the battlefield, / and runs a farm in the NAS.
+4923-5024 Now that he has ended this battle, / his own battle is over too, it seems.
+5173-5273 Rick Monisky set out for Mars, / and is said to be continuing his research there.
+5292-5406 Mars, the birthplace of the Armodyne, / must be a place of endless interest to him.
+5653-5784 Under Professor Nemo's guidance, / all the soldiers made into PSY, / Schmitt among them, received treatment.
+5796-5910 Schmitt returned to the GUCF space corps, / but it is said that many suffered aftereffects / that only a PSY can understand.
+6143-6257 wide Lur Xecran is traveling to learn more / about the place called Earth.
+6273-6398 Perhaps she believes that Wraith is alive / somewhere, and is looking for him.
+6548-6643 Lately, there are rumors of a black machine / appearing on the battlefield.
+6656-6762 They say its shadow spreads fear, / robs soldiers of the will to fight, / and wipes away the battle itself.
+6778-6877 fade 6861-6886 Is it only battlefield folklore? / Or...
+# Credit pages: page FIRST-LAST, then x,y,size text  (y = baseline; the rules under the headings are kept)
+page 3492-3586
+50,99,19 Game Design / Graphics
+322,146,23 Takayuki Jingu
+50,276,19 Graphics
+322,322,23 Kekkairou
+322,356,23 Yoshinori Ishiyama
+page 3882-3972
+50,67,19 Programmer
+322,113,23 Shinji Hamada
+50,191,19 Main Programmer
+322,235,23 Yukihiro Higuchi
+50,313,19 Director / Programmer
+322,357,23 Hideo Suzuki
+page 4272-4362
+50,118,19 Character Design
+322,159,23 Naoyuki Onda
+50,276,19 Mechanical Design
+322,322,23 Takumi Sakura
+322,356,23 Kekkairou
+page 4662-4752
+50,115,19 Graphics Cooperation
+290,167,23 ARTDINK Corporation
+290,195,23 Layup Co., Ltd.
+50,281,19 Art Setting
+290,329,23 KUSANAGI Co., Ltd.
+page 5051-5142
+50,187,19 Music Production
+328,187,23 PROCYON STUDIO
+322,225,17 Music
+322,253,23 Yasunori Mitsuda
+322,282,17 Sound Effects
+322,310,23 Junya Kuroda
+page 5442-5548
+50,188,19 Animation
+326,187,23 ACTAS Inc.
+322,232,14 Direction, Storyboard, Mecha Animation
+322,260,23 Koji Ito
+322,295,17 Character Animation Director
+322,323,23 Naoyuki Onda
+page 5528-5626
+50,188,19 Game Tuning
+326,187,23 Sarugakucho Inc.
+322,242,23 Toru Hashimoto
+322,292,23 Naoya Kojima
+322,325,23 Atsuhito Watanabe
+page 5922-6030
+50,139,19 Assistant Producer
+338,182,23 Kentaro Suzuki
+50,270,19 Producer
+338,318,23 Daisaku Ikejiri
+page 6008-6114
+50,188,19 Executive Producers
+344,238,23 Yasuhide Kobayashi
+344,272,23 Takafumi Fujisawa
+page 6414-6507
+45,188,19 Executive Supervisors
+344,248,23 Tomikazu Kirita
+344,298,23 Fumiya Takeno
+344,332,23 Masatsuka Saeki
+page 6964-7079
+50,189,19 Planning and Production
+276,230,23 OMIYA SOFT Co., Ltd.
+page 7078-7225
+^320,211,21 Production and Copyright
+^320,240,21 Sony Computer Entertainment Inc.

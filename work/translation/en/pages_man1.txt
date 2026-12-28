@@ -1,0 +1,533 @@
+@0601 Contents | Contents
+0 #Quick Guide
+=250,75,332,94 ^#Management
+=450,75,532,94 ^#Management
+3 [Game Flow]
+4 [World Map]
+5 [Skill]
+6 [Basic Controls]
+7 [Area Map]
+8 [Neighbor Effects]
+9 [Management]
+10 [Setup Phase]
+11 [Lasting Effects (Member)]
+12 [Mission]
+13 [Training Phase]
+14 [Graduation]
+15 [About Saving]
+16 [Mission Prep]
+17 [Member Rooms]
+18 #Mission
+19 [Hangar]
+20 [Mission Overview]
+21 [Supply]
+22 [Stock]
+23 [Command Mode]
+24 [Mission Info]
+25 [Active Mode]
+26 [Battle Screen]
+27 [Settings]
+28 [Sub-Members]
+29 [Arts]
+30 [Veterans]
+31 [Lasting Effects (Unit)]
+@0602 Contents | Contents
+0 #Battle
+1 #Data
+2 #Data
+3 [Battle]
+4 [Captain Data]
+5 [Character]
+6 [Battle Steps]
+7 [Member Data]
+8 [Fame]
+9 [Armodyne Data]
+10 [Trust]
+11 [Weapon Data]
+12 [SP]
+13 [Shields and Parts]
+14 [Carrier Data]
+15 [Attributes]
+16 #Glossary
+17 [Type]
+18 [Glossary]
+19 [Rank]
+20 [Skill Level]
+21 [Terrain]
+22 [Spec]
+@0603 Game Flow | Quick Guide
+0 #Basic Game Flow
+1+2 ^World Map // Choose area
+6+14 ^Area Map // Choose mission
+8+9 ^Setup
+11+12 ^Training
+=426,190,504,212 ^Mission
+17 As the story goes on, you can recruit new members. // It is also the captain's job to train rookies into full-fledged soldiers.
+@0604 Basic Controls | Quick Guide
+0 #Controller
+11 D-pad{t70}Move cursor
+15 ○ button{t70}Confirm
+19+20 × button{t70}Cancel
+23 R1 button{t70}Switch info
+28+29+31 START{t70}Skip // {t70}messages
+@0605 Management | Quick Guide
+0 #Setup Phase
+1 Organize your platoon.
+2 Check the mission info // and plan your setup.
+4 Buy [Supplies] // to prepare for the mission.
+6+7 In the [Hangar], change who pilots // each unit and set who will sortie.
+10 When setup is done, go on to training.
+13 > [Setup Phase]
+15 Once you go on to the training phase, some Setup commands can no longer be used.
+@0606 Management 2 | Quick Guide
+0 #Training Phase
+2 Raise your [Main Members].
+4+6 Choose each member's training // from the training menu.
+7 Make good use of items.
+9 Talking with members // has various effects.
+11 After the set number of training // sessions, go on to the mission.
+14 > [Training Phase]
+15 You cannot save during the training phase. // You also cannot move to the World Map or Area Map.
+@0607 Mission | Quick Guide
+0 #Mission
+1 Command the units on the map // and aim to meet the victory conditions.
+2 Once a turn begins, // the game goes on automatically.
+3+4 Press the △ button to stop it // and give orders to your units.
+5+6 Meet the victory conditions // to clear the stage.
+7 > [Mission]
+@0608 About Saving | Quick Guide
+0 - !At least 87 KB! of free space is needed
+1 - Up to 3 saves on one // Memory Card (PS2)
+4 - Kinds of save
+6+10 ・Normal save // {t16}Saves platoon data and progress // ・Suspend save // {t16}Saves the state mid-mission
+12 - When you can save
+15 ・Setup phase: normal save // ・Mission prep screen: normal save // ・During a mission: suspend save
+=430,115,492,140 ^Setup
+7+8 ^Training
+=424,230,500,268 ^Mission // Prep
+=424,304,500,328 ^Mission
+=506,118,566,134 ^{s}Normal
+=510,238,570,254 ^{s}Normal
+=510,307,570,323 ^{s}Suspend
+@0609 About Saving 2 | Quick Guide
+0 #Saving in the Setup Phase
+1 - Choose "Save" from the menu // to save your progress.
+2 - Choose a MEMORY CARD slot // and decide where to save.
+3 You cannot save in the training phase.
+@060a About Saving 3 | Quick Guide
+0 #Saving on the Mission Prep Screen
+1+2 - You can also save your progress on the // prep screen just before a mission.
+3 - Choose "Save" from the menu // to save.
+6 - Choose a MEMORY CARD slot // and decide where to save.
+@060b About Saving 4 | Quick Guide
+0 #Mission Suspend Save
+1 - Choose "Suspend" from the General // commands to save the state of the // mission so far.
+2 - Choose a MEMORY CARD slot and // decide where to save.
+3 - When you resume from suspend data, // you can choose from the following.
+4 - Resume from the suspended turn
+5 - Start the mission over (Retry)
+6 When the save is done, you return to the title screen automatically. // Suspend data and normal save data are saved separately in the same place.
+@060c World Map Screen | World Map
+0 The phase for moving to the various mission stages. // Choose an area on the World Map, then a mission within it.
+1 #How to Read the Screen
+3 #Phase Info
+6 Shows the current phase.
+10 #World Map Menu
+13 Choose an area, Setup or End Game.
+16 #Guide
+18 Explains the menu commands.
+21 If you choose "End Game", you lose your progress and return to the title screen.
+22 > [Setup Phase] > [Area Map]
+@060d Area Map Screen | World Map
+0 #How to Read the Screen
+2 #Phase Info
+3 Shows the current phase.
+5 #Area Map Menu
+6 Choose the mission to take on.
+8 #Mission Info
+9 Shows the details of the mission.
+11 #Guide
+13 Explains the menu commands.
+12 - Press × to go back to // the World Map.
+14 - Normally, you cannot enter // a mission you have cleared.
+15 - Some can be entered again.
+@060e Setup Phase Screen | Setup Phase
+0 #How to Read the Screen
+2 #Phase Info
+3+4 Shows the current phase, // such as Setup or Training.
+6 #Setup Phase Menu
+7 Choose a Setup command.
+9 #Captain Status
+10 Shows the captain's status, // the Cr you can use and so on.
+12 #Guide
+13 Explains the menu commands.
+@060f Setup Phase Menu | Setup Phase
+0 #End Setup
+1 #Mission Info
+2 Go on to the training phase.
+3 Check the coming mission.
+4 [Member Rooms]
+5 #Database
+6 Check how your members are.
+7 Browse the database.
+8 [Hangar]
+9 #Settings
+10 Set sorties and change equipment.
+11 Change the game settings.
+12 [Supply]
+13 #Save
+14 Save your progress and so on.
+15 Buy the supplies you need for // missions and training.
+16 #World
+17 [Stock]
+18 Move the platoon to another area.
+19 Check the supplies in stock.
+20 Some menu commands differ before you take a mission and early in the game.
+@0610 Setup: Captain Status | Setup Phase
+0 #Captain Status
+1 #Captain
+2 Player's name
+3 [Fame]
+4 Fame you have earned
+5 #Cr
+6 Funds you can use now
+7 [CSP]
+8 Current / max CSP
+10 #Members
+9+11 [Main members] / // Main + [sub-members]
+~375,117,585,130 {s}Captain: Alec Landau
+~375,130,585,143 {s}Fame: 142400{t92}Cr: 106795
+~375,143,585,156 {s}CSP: 99/99{t92}Members: 14/17
+@0611 Setup Phase Flow | Setup Phase
+1 #Check the Mission Info
+2 Set up your platoon so that it can // sortie on the next mission.
+3+4 For example, if the next mission is // "{S} (Sniper) cannot sortie", you must // remove Sniper [type] units from // the [Hangar] to be able to sortie.
+7 #Get Supplies
+12 Buy Armodynes, weapons and items, // and recruit new members.
+@0612 Setup Phase Flow 2 | Setup Phase
+1 [Member Rooms]
+2 Once you go on to the training phase, you can no longer do the following.
+3 Place the members you want to // sortie, and prepare for training.
+4 - Place new members in empty rooms
+5 - Swap main and [sub-members]
+8 - Use [Supply]
+7 [Hangar]
+9 Set up your Armodynes, // check the sortie hangars // and change how your // Armodynes are placed.
+10 Placing the members who will sortie in rooms is especially important. Be sure to decide who will sortie this time before you end Setup.
+12 #Save
+13 We recommend that you save // your progress here.
+15 #End Setup
+16 When you end Setup, go on to training.
+@0613 Training Phase Screen | Training Phase
+0 #How to Read the Screen
+2 #Phase Info
+3 Shows training sessions and [CSP].
+5 #Training Phase Menu
+6 Carry out training commands.
+8 #Captain Status
+9 Shows the captain's status, // the Cr you can use and so on.
+11 #Guide
+12 Explains the menu commands.
+@0614 Training Phase Menu | Training Phase
+0 #Mission
+1 #Database
+2 End training and go on to the mission.
+3 Browse the database.
+4 #Start Training
+5 #Settings
+6 Start training.
+7 Change the game settings.
+8 [Member Rooms]
+9 #Items
+10 Tell members what to train.
+11 Use items.
+12 [Hangar]
+13 Set sorties and change equipment.
+14 [Stock]
+15 Check the supplies in stock.
+16 #Mission Info
+17 You cannot use [Supply] // during the training phase.
+18 Check the coming mission.
+@0615 Training: Captain Status | Training Phase
+0 #Captain Status
+1 #Captain
+2 Player's name
+3 [Fame]
+4 Fame you have earned
+5 #Cr
+6 Funds you can use now
+7 [CSP]
+8 Current / max CSP
+10 #Members
+9+11 [Main members] / // Main + [sub-members]
+12 #Phase Info
+13 *Sessions*{t76}Training sessions left
+14 #CSP
+15 Current / max CSP
+~375,117,585,130 {s}Captain: Alec Landau
+~375,130,585,143 {s}Fame: 142400{t92}Cr: 106795
+~375,143,585,156 {s}CSP: 99/99{t92}Members: 14/17
+@0616 Training Phase Flow | Training Phase
+1 [Member Rooms]
+2 Choose training for your members. // You can also talk with members // and change their rooms.
+4 #Use Items
+5 See how things are from the // members' status and from talking, // and use items if you need to.
+7 #Start Training
+8 Start training.
+@0617 Training Phase Flow 2 | Training Phase
+1 #Events
+2 Events may happen during training. // Some of them make training more // effective, while others make it // less effective.
+4 #Mission
+5 After the set number of sessions, // you can go on to the mission. // Put your training to the test there!
+@0618 About Training | Training Phase
+0 Train your members to improve their abilities. // The abilities raised by training mainly affect Armodyne skills. // Which training affects a skill depends on the Armodyne [type].
+1 #Armodyne Skills and Training
+=80,167,265,190 ^{G} *Gunner Skill*
+5+6 ^AGL: big up{t130}DEX: small up
+=375,167,565,190 ^{A} *Assist Skill*
+7 ^DEX: big up{t130}INT: small up
+=80,226,265,249 ^{F} *Fighter Skill*
+11 ^STR: big up{t130}AGL: small up
+=375,226,565,249 ^{B} *Bomber Skill*
+12 ^INT: big up{t130}STR: small up
+=80,280,265,303 ^{S} *Sniper Skill*
+15 ^DEX: big up{t130}STR: small up
+16 *Training* [Rank]
+17 One measure of a member's rank. // It also shows how experienced they are.
+@0619 About Training 2 | Training Phase
+0 When training raises an ability, it has the following effects.
+1 - [Skill] *Up* // Lets members pilot Armodynes with higher [requirements].
+2 - *Hit and Evade Rates Up in Battle* // Raises the hit rate with weapons of the same [type] as the skill. // Also raises the evade rate against weapons of that type.
+3 - *Other Effects* // Each kind of training affects more than Armodyne skills. // It also has the effects below.
+4 *STR Training* ⇒ Survival rate if destroyed in a mission
+5 *AGL Training* ⇒ Turn order in missions
+6 *INT Training* ⇒ How cleverly they act in missions
+@061a Training Menu | Training Phase
+0 #Rest
+1 Lets a member rest from training. Restores the member's [SP].
+2 #STR Training
+3 #AGL Training
+4+6 Trains strength. // Affects {F}{S}{B} [skills]. // Affects the rate of returning // alive if destroyed in a mission.
+5 Trains agility. // Affects {G}{F} skills. // Affects turn order in missions.
+7 #DEX Training
+8 #INT Training
+9+10 Trains dexterity. // Affects {G}{S}{A} skills.
+11 Trains the mind. // Affects {A}{B} skills. // Affects how cleverly they act in missions.
+@061b Full Training | Training Phase
+0 Equip certain carrier [parts] to be able to do full training. // Full training carrier parts appear in Supply as the story goes on.
+1 #Full Gunner
+2 #Full Assist
+3 Full training for // {G} [skills]. // AGL big up + DEX small up
+4 Full training for // {A} skills. // DEX big up + INT small up
+5 #Full Fighter
+6 #Full Bomber
+7 Full training for // {F} skills. // STR big up + AGL small up
+8 Full training for // {B} skills. // INT big up + STR small up
+9 #Full Sniper
+10 Only one kind of full training gear can be installed. If you install another, the one already installed is removed.
+11 Full training for // {S} skills. // DEX big up + STR small up
+@061c About Skills | Training Phase
+0 [Skill]
+1 Shows how well a member handles each Armodyne [type]. // The higher the skill, the better they pilot that type. // Skills are shown by red and green bars at the bottom of the member info.
+2 [Requirements]
+3 #Hit and Evade
+4 A member must have the skill level set // for each Armodyne to pilot it.
+5 Hit and Evade go up.
+6 - Hit rate with weapons of that type
+8 - Evade rate against weapons of that type
+9 Requires{t78}{F} skill level 2+
+11+12 Requires{t78}{F} skill level 3+ // {t78}{G} skill level 2+
+@061d Talk | Training Phase
+0 During training, choose [Member Rooms] and then "Talk" // from the menu to talk with a member.
+1 #Effects of "Talk"
+2 Lets you learn how the member is doing and about [neighbor effects]. // Raises the member's [Trust]. // On rare occasions, an event may happen, depending on the member's [character].
+3 #What Happens
+4 Improve conditions and room placement based on what members say, // and you can make training more effective. // Also, the higher their Trust, the more readily members follow orders, // which gives you an advantage in missions.
+5 Talking with a member uses the captain's [CSP]. // CSP does not recover by itself during the training period. // Watch how much CSP you have left, so that you can act when it counts.
+@061e Items: Management | Training Phase
+0 Choose Items from the training phase menu // to use an item on a member.
+1 #Item Examples
+2 #Heal Drink
+3 Restores the member's [SP].
+4 #Cool Tablet
+5 Shows the [neighbor effects] // between members.
+6 Using an item uses the captain's [CSP]. // Watch how much CSP you have left, so that you can act when it counts.
+7 #Art: Bull's-eye
+8 Teaches the member // the [art] "Bull's-eye".
+@061f Neighbor Effects | Training Phase
+0 Members live together in the carrier's [Member Rooms]. // The influence of a member in the next room is called a neighbor effect.
+1>22 #Sympathy
+2>22 #Learning
+3 ^Cause
+4 Same personality?
+5 Cause{t77}Neighbor trains better?
+6 Effect
+7 Affects [Trust]?
+8 Effect
+9 Learns by watching?
+10>22 #Love
+11>22 #Dislike
+12 Cause{t84}Attractive neighbor...?
+13 ^Cause
+14 Opposite personality?
+15 Effect
+16 [SP] goes up, but...?
+17 Effect
+18 Loses motivation...?
+19>22 #Admiration
+20 #Range of Neighbor Effects
+21 ^Cause
+22 Charming neighbor?
+23 Only affects rooms to the left and right. // Does not affect rooms above or below.
+24 Effect
+25 Personality changes?
+26 You can judge neighbor effects by talking with members, // or check them with the item Cool Tablet.
+@0620 Management Events | Training Phase
+0 Events may happen during training. // Some affect one person, others all of the [Member Rooms]. // Some have a good effect on training, others a bad one.
+1 #Event Examples
+2 ^#Slump
+3 ^Effect
+4 ^Training results go down
+5 ^#Peak Form
+6 ^Effect
+7 ^Training results go up
+8 ^#Encouragement
+=48,277,95,294 ^Effect
+=102,277,302,294 ^All rooms recover [SP]
+10 ^#Sortie Refusal
+12 ^Effect
+13 ^Cannot sortie on missions
+11 Some management events have // a lasting effect. // {arrow} [Lasting Effects]
+@0621 Lasting Effects | Training Phase
+0 Some [management events] have a lasting effect on members.
+1 ^#Out of Form
+2 ^Training results are lower than usual.
+4 ^#In Form
+5 ^Training results are higher than usual.
+7 ^#Ill
+8 ^Lose a little [SP] after training.
+10 ^#High Spirits
+11 ^Recover a little SP after training.
+13 ^#Lazy
+14 ^Sometimes skip training.
+16 ^#Willful
+17 ^Change their training on their own.
+19 ^#Resistance
+20 ^Not affected by management events.
+22 ^#Sortie Refusal
+23 ^Cannot sortie on missions.
+25 ^#Stubborn
+26 ^Not affected by [neighbor effects].
+28 *How Long They Last* // Lasting effects wear off if you use the item Cure Drink on the // member, or after several training sessions.
+@0622 Training Tips | Training Phase
+0 #Tips for Training
+1 - Choose training that suits the [type] of Armodyne you want them to pilot.
+2 - Let members rest before their [SP] gets too low.
+3 - Talk to members and find out what they are thinking.
+4 - Place members with personality, gender and training in mind.
+5 - Use items to deal with all kinds of situations.
+6 - Watch how much [CSP] the captain has left.
+7 Train your members efficiently, and you are a true captain.
+8 Members use SP when they train. When SP is low, they rest on their own. // Low SP has various disadvantages. // Keep an eye on your members' SP as you train, and let them rest at times.
+@0623 Mission Prep Screen | Mission Prep
+0 #How to Read the Screen
+2 #Phase Info
+3 Shows the current phase.
+5 #Mission Prep Menu
+6 Carry out mission prep commands.
+8 #Captain Status
+9 Shows the captain's status, // the Cr you can use and so on.
+11 #Guide
+12 Explains the menu commands.
+@0624 Mission Prep Screen 2 | Mission Prep
+0 The icons on the simple map of the mission prep screen // show where units are placed at the start. // Dark icons are units that cannot sortie. // You cannot tell where enemy reinforcements will appear. // Neutral units appear in some missions.
+1 #Allied Units
+2 #Neutral Units
+11 #Enemy Units
+14 *About Neutral Units* // They belong to neither the enemy nor your platoon, and you cannot control them. // They often appear as allies, and are shown as yellow units.
+@0625 Mission Prep Menu | Mission Prep
+0 #Start Mission
+1 [Stock]
+2 Go on to the mission.
+3 Check the supplies in stock.
+4 #Drop Mission
+5 #Mission Info
+6 Check the coming mission.
+7 Cancel the mission and go back to // the Area Map.
+8 #Database
+9 [Member Rooms]
+10 Browse the database.
+11 Check your members' status and // how they are doing.
+12 #Settings
+13 Change the game settings.
+14 [Hangar]
+15 #Save
+16 Set sorties and change equipment.
+17 [Supply]
+18 Save your progress and so on.
+19 Buy the supplies you need for // missions and training.
+@0626 Prep: Captain Status | Mission Prep
+0 #Captain Status
+1 #Captain
+2 Player's name
+3 [Fame]
+4 Fame you have earned
+5 #Cr
+6 Funds you can use now
+7 [CSP]
+8 Current / max CSP
+10 #Members
+9+11 [Main members] / // Main + [sub-members]
+12 #Screen Info
+13 #CSP
+14 Current / max CSP
+~375,117,585,130 {s}Captain: Alec Landau
+~375,130,585,143 {s}Fame: 142400{t92}Cr: 106795
+~375,143,585,156 {s}CSP: 99/99{t92}Members: 14/17
+@0627 Drop Mission | Mission Prep
+0 You can drop a mission on the mission prep screen.
+1 #When to Drop a Mission
+2 - Your members are not trained enough to clear the mission.
+3 - A [management event] or the like broke the sortie rules.
+4 - You made a mistake in choosing members or Armodynes.
+5 If this happens, drop the mission and try again after you // change your platoon or train members on another mission.
+6 #After Dropping
+7 When your Fame drops, there are the following disadvantages. Avoid dropping missions as much as you can.
+8 - You return to the Area Map.
+9 - Your platoon, training results // and lasting effects carry over.
+10 - Recruits start with lower abilities
+11 - New supplies appear less often
+12 - Your [Fame] goes down.
+@0628 Member Rooms Screen | Member Rooms
+0 #How to Read the Screen
+1 This screen shows the rooms where main members train. // Choose a member to open the menu.
+3 #Phase Info
+4 Shows the current phase.
+6 #Member Rooms Menu
+7 Give commands to each member.
+9 #Member Status
+10 Check the member's status.
+12 #Guide
+13 Explains the menu commands.
+14 When choosing a room, you can switch // the members you see as follows. // □ button: view [Sub-Members] // △ button: view [Veterans]
+@0629 Rooms Menu (Setup) | Member Rooms
+1 #Training Menu
+2 #Placing New Members
+3 When you recruit a new member, // choose where to place them.
+4 Choose training from the // command list.
+5 - An empty [room]
+7 #Swap Member
+8 - Sub-Members
+9 Swap [main members] and // [sub-members].
+11 #Change Room
+12 If the Member Rooms are full, // swap one of the main members // with the sub-member that you // want to place.
+13 Swap members between rooms.
+14 Swap Member cannot be used // during the training phase.
+@062a Rooms Menu (Training) | Member Rooms
+1 #Training Menu
+4 Choose training from the // command list.
+7 #Change Room
+9 Swap members between rooms.
+15 #Talk
+16 Talk with the member.
+26 During training, you cannot place // [sub-members], even in empty rooms.

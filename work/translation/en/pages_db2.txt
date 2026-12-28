@@ -1,0 +1,181 @@
+@06cd Hannibal MBT
+A main battle tank, a weapon of the old world.
+Tanks remained in the world for some time after the Anadol Arms Treaty was signed. The Hannibal was the newest of its day. Parts of its body use the titanium-carbon fiber composite armor still found on today's Armodynes, to save weight.
+Tanks later vanished as the treaty was extended, but wealthy collectors, anti-government groups and others seem to have secretly kept some.
+The first Armodynes were no match for a tank's mobility and firepower. A modern one might fight it on even terms.
+@06ce Truck
+A large general-purpose truck.
+It is mainly used to carry soldiers and supplies, but it can also hold a small Armodyne, or tow a semi-trailer for transporting Armodynes.
+Though not a combat vehicle, it has fairly strong armor and can withstand attacks from Armodynes to some extent.
+@06cf G-Battery
+A machine gun battery for base defense.
+It has two 25 mm Gatling guns. It is unmanned, and attacks by remote control from the base or on its own through AI.
+It can also be used as an anti-air weapon, and can shoot down carriers passing overhead.
+Its type is treated as Gunner.
+@06d0 C-Battery
+A cannon battery for base defense.
+It has a 240 mm cannon. It is unmanned, and attacks by remote control from the base or on its own through AI.
+It has long range and great power, but cannot target enemies at close range.
+It can also be used as an anti-air weapon, and can shoot down carriers flying at quite high altitudes.
+Its type is treated as Sniper.
+@06d1 M-Battery
+A multiple missile battery for base defense.
+It fires several missiles or rockets of around 120 mm at the same time.
+Like a Bomber's multi-missiles, they can fly in an arc, so it can target enemies over obstacles.
+It is unmanned, and attacks by remote control from the base or on its own through AI.
+It can also be used for anti-air missiles, and can shoot down carriers flying at quite high altitudes.
+Its type is treated as Bomber.
+@06d2 Lepus-L
+A four-legged self-propelled gun made on Mars.
+It is an unmanned weapon controlled by AI.
+On Mars, it is mainly used to guard factories and other facilities. The Lepus-L is the civilian type converted into a weapon that can take on Armodynes, with two laser cannons on its turret.
+The MO has very few soldiers on Earth, so the Lepus became essential to its activities there.
+Besides this L type, there are reports of a military Lepus armed with machine guns.
+Its type is treated as Gunner.
+@06d3 Tunguska
+A prototype large Armodyne developed by Staniv of EES.
+It began as a state project to build large work Armoloids, but it seems that the plan was to turn it into a weapon from the start. The MO, which bought out Staniv, sped that up.
+With its 360 mm cannon and large multi-missile launcher, it is unrivaled at long range. As an Armodyne, though, it feels unfinished. Legs to bear its weight were not ready in time, so its lower half runs on treads. It also cannot make full use of its new control system, so it moves slowly and is very weak against close-range attacks.
+@06d4 Albireo
+A large weapon developed by Selwin in OCS under the guidance of MO engineers.
+It has two 35 mm Gatling guns and two large grenade launchers on its back.
+The Albireo could be called a test model for the walking system of large Armodynes. It uses four legs to support its weight, and has better mobility and evasion than the Tunguska.
+But because it was built only to test walking, it has nothing that could be called an upper body, and its design ended up looking like a spider.
+Mass production was also considered, and there are reports of several more besides the one that Major Banza used.
+@06d5 Delphin
+A large weapon for space combat.
+It was developed under Major Maguit of the MO at a private space plant that the MO had seized.
+Its camera eyes and the way its manipulators work just barely make it an Armodyne, but its overall silhouette is that of a space fighter.
+The tips of its manipulators are shaped like a Fighter's blade, and can deal powerful slashing damage to armor. It also has huge rail cannons on its left and right wings.
+With strong thrusters for high-speed movement, it achieves amazing mobility and evasion despite its huge size.
+@06d6 Giansar
+A large Armodyne for combat in space and on the Moon. It was developed under Major Maguit of the MO at a plant on the Moon.
+It has its own large laser rifle and a hand cannon (it can change weapons like a normal Armodyne). It is one of the results of the large Armodyne project, and far surpasses normal Armodynes in durability and in the power of its weapons. It can also change into a flight form to move with greater mobility.
+It was a powerful weapon on the Moon, but its legs were not strong enough, so it could not be used on Earth.
+@06d7 Goliath
+A large Armodyne that can operate under Earth's 1G.
+It could be called the finished form of the MO's large Armodyne project. It was developed under the MO's direction by UI in NAS, which the MO controlled.
+It is even bigger than the Giansar, and has a huge Gatling gun and a hammer-like knuckle powerful enough to shut down an Armodyne's functions. Both its attack and defense were greatly improved.
+On the other hand, because this giant body was also given heavy armor, its movement and evasion are extremely low.
+@06d8 Centaur
+Data from the large Armodyne projects, such as the Tunguska, Albireo and Goliath, was sent to Mars step by step. Mars used it for its own development, and the Centaur is the culmination of that work.
+It was designed to operate in 1G as well, and uses the Albireo's four legs to move. Its upper body, slightly lighter than the Tunguska's, has two large cannons and a powerful multi-missile launcher.
+Nearly all of the problems of the experimental machines have been solved, and it is fair to say that this machine truly completed the project.
+@06d9 Tempest
+An automated defense weapon made to protect strongholds in space.
+At first, it was planned purely as a giant gun battery, but Armodyne-like elements were added based on data from the Tunguska and others, which gave it this unique look.
+It is a robot weapon, but a base or the control facility of an unmanned factory can be placed inside or directly under it, so it also serves as a key facility itself.
+It is armed with two large rail cannons and a total of four laser cannons, front and back. Its head is the same on both sides and turns freely, so it can watch all 360 degrees.
+@06da Metraon
+A giant space weapon developed by G1. It is thought that G1 built it in a space plant disguised as a resource asteroid.
+It has several laser cannons in its chest, and on both arms, "Wave Cannons": electromagnetic guns that deal great damage while shutting down an Armodyne's functions.
+It also carries a weapon named the "Empathy Intruder". It was still in development and its effects were unstable, but a weapon that controls human emotions is truly atrocious.
+It has tough defenses as well, and can even enter the atmosphere on its own.
+@06db Sparrow Hawk
+A mid-size tilt-rotor Armo-carrier.
+It is the most common type of Armo-carrier, and anti-government groups sometimes use models of the same line.
+Its generator is light and low-powered, so it cannot carry many Armodynes, but its specs are good enough for ordinary peacekeeping missions.
+Central used it, too, but after the Mars Incident, when it had to face high-performance Martian carriers, it gradually disappeared.
+@06dc Wyrm
+A large jet Armo-carrier.
+It is on the large side for an Armo-carrier made for atmospheric flight.
+It has a powerful generator and large Wasson engines, and excels in both carrying capacity and range.
+It is also highly durable, so it can safely wait behind the lines to command and resupply Armodynes.
+It has an aggressive form, but in keeping with the treaty, it is unarmed. It is purely a transport.
+It is currently Central's main carrier.
+@06dd Kensington
+A large Armo-carrier with hybrid jet/rocket engines.
+It can fly in space, enter the atmosphere, and leave it again with the help of boosters.
+Its powerful Wasson engines let it fly in the atmosphere, too, but that burns a lot of fuel, so it mostly operates outside it. It is assigned to Central's orbital troops, the G1 garrison, the lunar bases and so on. Among the state armies, only NAS, WES and EES own a carrier of this class.
+Besides the first ship, the Kensington, the class includes the Victoria and the Waterloo.
+@06de Frammarion
+The main Martian carrier, with hybrid jet/rocket engines.
+It can fly in space, and can enter and leave the atmosphere. It is a high-performance carrier that, even in the atmosphere, is a match for the Wyrm and others made just for it.
+It was also designed for travel between Earth and Mars, and can make the round trip by docking with an Elysium-class mother ship.
+Besides the first ship, Commander Milady's Frammarion, the class includes the Wilhelm (Xecran's ship), the Crassus and the Endymion.
+@06df Percival
+A mid-size Martian carrier with hybrid jet/rocket engines.
+In the MO, it is mainly used by commanders of company officer rank (as an exception, Major Maguit used a Percival class).
+It is less durable than the Frammarion class and has a shorter range, but it performs as well as Earth's Wyrm, and is more than enough to stand up to Central.
+Besides the first ship, the Percival, the class includes the Slipher and the Sagan.
+@06e0 Riot Gun
+A weapon for riot control.
+It fires hard rubber bullets of around 20 mm at high speed.
+It is meant to disable Armoloids and vehicles with thin armor, and has almost no effect on Armodynes.
+@06e1 Assault Rifle
+An assault rifle for Armodynes.
+It mainly uses 25 mm armor-piercing rounds.
+It is fairly light and can fire rapidly on the move. It also has a long range for a Gunner weapon, so it can be used to snipe from mid range. Its appeal is its flexibility: you can choose how to use it as the battle demands.
+@06e2 Machine Gun
+A light machine gun for Armodynes.
+It mainly uses 25 mm armor-piercing rounds.
+It is light and can fire rapidly on the move. It fires many rounds in a short time, so it hits more often than single-shot rifles and the like in the same time. But note that the damage depends on the number of hits, so it varies widely.
+@06e3 Shotgun
+A shotgun for Armodynes.
+It fires a mass of metal pellets at once.
+The shot spreads out in a cone, so it hits often. But the farther away the target is, the less concentrated the shot, so the damage goes down.
+The metal pellets deal blunt damage to enemy armor.
+@06e4 Laser Gun
+A laser gun for Armodynes.
+It fires a high-energy laser that deals damage through intense heat.
+There is almost no time lag before the laser hits, so it is extremely accurate.
+But in Earth's atmosphere it loses power, and its effective range is not long. It shows its true worth in space and on the Moon, where the atmosphere has little effect.
+(The attack rating in the spec table is for use in the atmosphere.)
+@06e5 Flamethrower
+A flamethrower for Armodynes.
+It deals damage with extremely hot flames.
+The flames do not fly far, so its range is short.
+It can fire continuously for a set time, so it hits often, but the flames are slow and it is hard to keep them on an enemy for long. For that reason, the damage varies widely and is unreliable.
+Few armies use it as an official weapon, and it is hard to get.
+@06e6 Knuckle
+A close combat weapon for Armodynes.
+It was originally made for riot control, but it proved effective in battles between Armodynes, too, and came into wide use. You simply punch with it, so it is easy to use and accurate. The damage varies little, so you can expect steady results.
+The Knuckle category also includes stronger weapons called Bumpers.
+@06e7 Mace
+A battle club for Armodynes.
+It takes some skill to use and is slightly less accurate than a Knuckle, but when it hits, the damage is high and varies little.
+It deals blunt damage to enemy armor. Few Armodynes come with anti-blunt armor as standard, and carriers are weak to blunt damage, so it is an effective weapon in many situations.
+@06e8 Blade
+A large sword for Armodynes.
+Its blade is mainly made of tungsten alloy, and deals severe slashing damage to an Armodyne's armor.
+The damage varies a little, but it is powerful.
+@06e9 Drill
+A rock drill equipped on an Armodyne.
+It is basically construction equipment for Armoloids, but guerrillas and others sometimes use it as is against Armodynes.
+It is not very powerful, but it only has to touch the enemy to deal steady damage that hardly varies at all. It is rarely sold as a weapon, so it is hard to get.
+@06ea Torch
+A close combat weapon for Armodynes.
+Its jet of hot plasma looks like a sword of light.
+As the name suggests, it is based on industrial welding torches. With a higher output, it came to be used as a weapon that melts through an Armodyne's armor with intense heat. It only has to touch the enemy to deal damage, so it is very accurate. Its power is on the low side, but it increases in space and on the Moon.
+@06eb Sniper Rifle
+A sniper rifle for Armodynes.
+It mainly uses 30 mm armor-piercing rounds.
+It is light for a Sniper weapon, but it cannot fire rapidly, so you need to stand still and aim carefully to attack.
+If it hits, it deals steady damage that varies little.
+@06ec Anti-Tank Rifle
+An anti-tank rifle for Armodynes.
+It mainly uses 40 mm armor-piercing rounds.
+It was made to fight tanks. But after the treaty, tanks rarely appeared on the battlefield, and the Armodynes of the day had no chance in a head-on fight with one, so it was seldom actually used against tanks.
+It is slightly less accurate than a Sniper Rifle, but more powerful.
+@06ed Cannon
+A cannon for Armodynes.
+A rifled gun with a caliber of 80 to 240 mm.
+It is a long-range weapon mounted on the shoulder, and the main weapon of Sniper types.
+Its recoil is so strong that you must stand still in a stable stance to fire. That makes it hard to hit moving targets, and it cannot aim at enemies that are too close.
+When it hits, it deals very high damage that varies little, so you can rely on it.
+@06ee Rocket Launcher
+A rocket launcher for Armodynes.
+It fires 240 mm-class rockets packed with powerful explosives.
+It has an extremely long range, and its rockets deal severe blast damage, so it is one of the strongest Sniper weapons.
+However, its rockets are slower than cannon shells and so on, so it is slightly less accurate. Also, only arms built just for Snipers can handle it, so only N-grade machines can equip it.
+@06ef Rail Gun
+A rail gun mounted on an Armodyne's shoulder.
+It uses electromagnetic force to launch projectiles of up to around 200 mm at high speed.
+Its accuracy, range and attack are average, but it can deal blunt damage, which is rare for a Sniper weapon.
+Its power also increases in space and other places with little air resistance.
+@06f0 Repair Tool
+Equipment for repairing Armodynes.
+It is almost the same as the repair tools used by civilians.
+It repairs the machine with a welding torch, and injects power to restore the linear nanofiber units (the mechanism that drives an Armodyne).
+It is hard to reach yourself with the repairer, so you cannot repair your own machine.
+The same category also includes the Recover Rod, which fixes an Armodyne's malfunctions.

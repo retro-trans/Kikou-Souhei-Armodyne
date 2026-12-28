@@ -1,0 +1,314 @@
+@0684
+= Cr
+The unit of electronic money used in the GU. It also serves as funds, that is, the right to draw on army supplies.
+= CSP
+Commander Spirit Power, the captain's spirit power. It is used up when the captain gives orders and so on.
+> Captain Data
+= E Grade
+{E} A grade of Armodyne. Enhanced Grade. Enhanced units built on the latest ideas. They can use the weapons of more than one type, such as Gunner + Fighter, but with some limits. They are hard to handle and have strict requirements.
+> Types and Weapons | Grade
+= GU Spec
+An Armodyne spec with white and blue paint. It has a slight advantage in cities, but evades less well than the other specs. If you use it in a mission, however, you receive bonus Fame at the end, based on the number of units used.
+> Spec
+@0685
+= HP
+One of an Armodyne's abilities: its durability. When it reaches 0, the unit can no longer act. It can be recovered with an Assist unit's repairs or a Repair Kit item.
+> Armodyne Data 2 | Armodyne
+= M Grade
+{M} A grade of Armodyne. Mini Grade. Small units with low HP and some limits on the weapons they can use. Many are easy to handle, and they can enter narrow facilities and the like.
+> Types and Weapons | Grade
+= N Grade
+{N} A grade of Armodyne. Normal Grade. The most common grade, with few limits on weapons. It has the high-performance units that are the most specialized for each type.
+> Types and Weapons | Grade
+= SP
+Spirit Power. Shows a member's overall state of mind, including morale and fatigue. It is used up by training and by acting in battle.
+> SP
+@0686
+= Z.O.C.
+A zone that stops movement, read as "zock". A unit that moves into a square in front of, behind or beside an enemy unit with range 1 (the Z.O.C.) has to stop there.
+= Armodyne
+A weapon converted from the Armoloid, a humanoid work machine for developing Mars. Mechanized armored troops. With master-slave control, it directly reflects the abilities of the person who pilots it.
+= Active Mode
+The mode in a mission in which units act automatically. Press the △ button to go to Command Mode.
+> Active Mode | Mission
+= Assist
+{A} A type of Armodyne. A support unit. It repairs and supplies other Armodynes, and can use weapons that cause lasting effects on enemies.
+> Types and Weapons | Type
+@0687
+= Movement
+An Armodyne's ability to move. The higher it is, the farther it can move in 1 turn. The points used depend on the terrain of the map.
+> Neighbor Effects | Armodyne
+= Independent Unit System
+A system that lets units act on their own judgment.
+= Management
+One of the parts of the game, in which you buy supplies, organize your platoon and raise your members. It is divided into the Setup phase and the training phase.
+= Management Event
+An event that happens suddenly during management. It seems to have something to do with the members' characters.
+> Management Events
+= Area
+A certain region of the World Map that serves as a unit of operations. In most cases one state is one area, but there are also areas such as Earth orbit and the Moon.
+> Area Map Screen
+@0688
+= Evade Modifier
+One of an Armodyne's abilities. It affects the hit rate when the unit is attacked in battle. The higher it is, the better the unit evades and the harder it is to hit.
+> Hit and Evade | Modifier
+= Learning Effect
+{i1} A neighbor effect. If a member with higher abilities in the next room is doing the same training, the training is more effective.
+> Neighbor Effects
+= Mars Spec
+An Armodyne spec, usually painted red. It has an advantage on Martian terrain, but is weak on water.
+> Spec
+= Pierce
+{d1} An attack attribute. Attacks that deal piercing and cutting damage. The most common attack attribute.
+> About Attributes | Attack Attribute
+@0689
+= Gunner
+{G} An Armodyne type. A shooting unit. It covers a wide area from short to medium range and is the main force in battle.
+> Types and Weapons | Type
+= Snow Spec
+An Armodyne spec with snow camouflage. It has an advantage on terrain such as snowfields, but is weak in forests and on ground.
+> Spec
+= Carrier
+Short for Armo-carrier. An air transport that carries Armodynes. It is also where members live during operations. The number of members it can house and units it can store depends on its performance.
+> Carrier Data
+= Dexterity
+A member ability. It shows how dexterous a member is, and is related to Sniper, Assist and Gunner skills and requirements. It is not shown in the game.
+> About Training
+@068a
+= Grade
+A category of Armodyne. Armodynes are divided by size and function into {M}, {N} and {E} grades. The weapons they can use differ for each.
+> Types and Weapons | Armodyne
+= Training
+One of the phases of management. An important phase in which you train and raise your members. Besides improving members' skills, looking after their physical and mental health is an important part of running a platoon.
+> Training Phase Screen | Management
+= Lasting Effect
+An effect on a member or unit that continues for some time. It disappears when its period ends, and can also be removed with items or the abilities of an Assist unit.
+> Lasting Effects
+= Dislike Effect
+{i2} A neighbor effect. When a member with the opposite personality (Careful <-> Bold) and low charm is in the next room, a lot of SP is lost with every training session.
+> Neighbor Effects
+@068b
+= Limit
+One of an Armodyne's abilities. The pilot's skill counts only up to this value. Even if the pilot has a higher skill, it is treated as this value.
+> Armodyne Data 2 | Armodyne
+= Attack Attribute
+The kind of attack. There are 3 kinds, Pierce, Impact and Heat, and each can be reduced by a different kind of armor. Attack attributes are shown as icons.
+> About Attributes
+= ATK
+One of a weapon's abilities. It shows how much damage an attack deals. The amount of damage varies, and also goes up and down with the hit rate.
+> Weapon Data 2 | Weapon
+= Merit
+Points given to a member for how well they do. Training raises training merit, and landing attacks in missions raises combat merit. When merit reaches 100, the matching rank goes up by 1.
+> Rank
+@068c
+= Cost Limit
+A limit when you create a team for Battle, set by the rules you choose. A team cannot be used if the total price of its Armodynes and weapons is over this value.
+> Battle
+= Command Mode
+The mode in a mission in which you check the situation and give orders to your units. Press the △ button in Active Mode to go to Command Mode. Choose Active from the General commands to go to Active Mode.
+> Command Mode
+= Mission Reward
+The funds (Cr) you receive from GUCF headquarters when a mission ends. They are set for each mission, and you can check them in the mission info.
+> Results Screen
+= Desert Spec
+An Armodyne spec with desert camouflage. It has an advantage in deserts and wasteland, but is weak on grassland and in forests.
+> Spec
+@068d
+= Sub-Member
+A reserve member who is not placed in the Member Rooms as a main member. As a rule, abilities do not change while someone is a sub-member. If you make a main member a sub-member, their Trust goes down.
+> Sub-Members Screen
+= Line of Fire
+An imaginary line drawn straight from the attacking unit to the defending unit. In normal attacks, obstacles on this line lower the hit rate or make the attack impossible. Bombers can attack regardless of the line of fire.
+= Range
+One of a weapon's abilities. It shows how far away you can attack. Some weapons have a range that does not let you attack from too close.
+> Weapon Data 2 | Weapon
+= Modifier
+A number added to the basic hit rate in battle. It comes from things such as the abilities of the Armodyne, the terrain and differences in height. In battle, modifiers are shown in the panels on the left and right.
+@068e
+= Spec
+A category of Armodyne. A spec suits the camouflage and functions of a unit to certain land. Depending on the terrain, it affects the evade modifier and movement.
+> Spec | Armodyne
+= Uses
+One of a weapon's abilities. It shows how many times the weapon can be used. When it reaches 0, the weapon can no longer be used. An Assist unit's supplies and the like can restore it.
+> Weapon Data 2 | Weapon
+= Admiration Effect
+{i3} A neighbor effect. When a member with high charm is in the next room, it seems to have some kind of influence.
+> Neighbor Effects
+= Requirements
+One of an Armodyne's abilities. If the pilot's skill level does not reach this value, the unit cannot be used.
+> Skill Level | Armodyne
+@068f
+= Careful
+A member personality. Puts the safety of themselves and their allies first, and prefers to play it safe. The opposite of Bold.
+> Member Data 2 | Personality
+= Trust
+A member ability. How much a member trusts the captain, shown as Hostile, Neutral or Loyal. When Trust is low, orders use more CSP and the member starts to ignore them. On the other hand, when it is too high, the member may only follow orders and become inflexible.
+> Member Data 2
+= Forest Spec
+An Armodyne spec with forest camouflage. It has an advantage in forests and bush, but is weak on sand.
+> Spec
+@0690
+= Skill
+A member ability. It shows how skilled a member is with each type of Armodyne. When a skill goes up, so does the hit rate with the weapons of that type, and the evade rate against attacks from that type. When a skill reaches a certain value, its skill level goes up, and the member can pilot Armodynes with higher requirements.
+> About Training
+= Square
+An imaginary area, a space on a grid, set on the mission map to make it easy to show distance, range and so on. The terrain of a square affects movement and the evade modifier.
+= Stock
+Goods that are stored and not equipped, or the storehouse that holds them.
+> Stock Screen
+= Sniper
+{S} An Armodyne type. A sniping unit. It is good at attacks from medium to long range, but its movement is a little low.
+> Types and Weapons | Type
+@0691
+= Personality
+A member ability. It shows what a member is like, as Careful, Neutral or Bold. Personality makes a difference to how members act in missions, and also affects the neighbor effects in training.
+> Member Data 2
+= Character
+A member ability. It awakens when you talk or when training ends, and causes certain management events. The game does not show what character a member has.
+> Character
+= Bold
+A member personality. Puts dealing damage to the enemy first and prefers to act aggressively. The opposite of Careful.
+> Member Data 2
+= Armor Attribute
+One of an Armodyne's abilities, which shields have as well. The higher the value, the more it reduces damage of that attack attribute. If the value is negative, it is a weak point and the unit takes more damage. Armor attributes are shown as icons.
+> About Attributes | Armodyne
+@0692
+= Turn
+In a mission, the period until every unit has acted once. It is also the unit that shows how long an operation takes.
+> Mission
+= Battle
+A mode in which teams made up of veterans fight each other.
+> Battle
+= Type
+A category of Armodyne. It shows the unit's role. There are 5 types, Gunner, Fighter, Sniper, Assist and Bomber, and they can use different weapons.
+> Types and Weapons | Armodyne
+= Strength
+A member ability. It shows how strong a member is, and is related to the survival rate when destroyed, and to Fighter, Sniper and Bomber skills and requirements. It is not shown in the game.
+> About Training
+@0693
+= Impact
+{d2} An attack attribute. Attacks that deal damage by blows and shock.
+> About Attributes | Attack Attribute
+= Team
+A platoon made up of veterans, for use in Battle mode. If you use Save Team to make it a separate piece of data, you can hand it to other players.
+> Battle
+= Terrain Modifier
+One of the modifiers that affect the hit rate. The value is set by the terrain of the square the defending unit is on. The higher it is, the better the unit evades.
+> Hit and Evade | Modifier
+= Intelligence
+A member ability. It shows how intelligent a member is, and is related to how cleverly they act in missions, and to Bomber and Assist skills and requirements. It is not shown in the game.
+> About Training
+@0694
+= Neutral (Personality)
+A member personality, between Careful and Bold. They get along well enough with both personalities, but they act on whims and are hard to read.
+> Member Data 2 | Personality
+= Neutral (Trust)
+A level of a member's Trust. Orders use more CSP than when a member is Loyal, but because the member's own judgment comes into it to some extent, this can sometimes work out better.
+> Member Data 2
+= Jump
+One of an Armodyne's abilities. The higher it is, the higher the steps the unit can climb and drop down.
+> Armodyne Data 2 | Armodyne
+= Sympathy Effect
+{i4} A neighbor effect. When a member with the same personality is in the next room, it seems to have some kind of influence.
+> Neighbor Effects
+@0695
+= Abilities (Members)
+A member's basic abilities. They affect the skill for each Armodyne type, and some have other effects as well. You can improve them by training. They are not shown in the game.
+= Parts
+Armodyne equipment. You can customize an Armodyne's abilities by equipping parts. Once equipped, parts cannot be removed (but they can be replaced). You cannot equip more than one part of the same type.
+> Shield and Part Data
+= Heat
+{d3} An attack attribute. Attacks that deal damage by explosion and heat.
+> About Attributes | Attack Attribute
+= Area (Attack)
+One of a weapon's abilities. It shows the area you can attack. It is usually 1, but Bombers have weapons that can attack a large area at once.
+> Weapon Data 2 | Weapon
+@0696
+= Hangar
+Where Armodynes wait to sortie. Positions in the hangar are linked to positions on the mission map. Press the △ button in the hangar or on the mission prep screen to rearrange them.
+> Hangar Screen
+= Hostile
+A level of a member's Trust. It takes a lot of CSP to give them orders, and they often disobey. But you could also say that this is when a member's individuality shows best.
+> Member Data 2
+= Agility
+A member ability. It shows how agile a member is. It affects the turn order in battle, and is related to Gunner and Fighter skills and requirements.
+> About Training
+= Fighter
+{F} An Armodyne type. A close-combat unit. It cannot attack unless it is close, but it has great attack power, and the appeal of weapons that let you forget about the number of uses.
+> Types and Weapons | Type
+@0697
+= Weapon
+Armodyne equipment. Weapons are mainly for attacking, but shields, which are for defense, count as weapons too. The weapons that can be used depend on the type and grade of the Armodyne.
+> Weapon Data 2
+= Supply
+Buying the weapons and items your platoon needs. It uses your right to supplies granted by headquarters, in other words your funds (Cr).
+> Supply Screen
+= Supply Limit
+The number of the same item you can stock. It depends on the kind of carrier. With a supply limit of 4, you can stock up to 4 of the same item at a time.
+> Carrier Data 2
+= Setup
+One of the phases of management. Here you mainly recruit, place and swap members, buy supplies and arrange the hangar.
+> Setup Phase Screen | Management
+@0698
+= Facing Modifier
+One of the modifiers that affect the hit rate. It depends on the side from which the attacker strikes the defender. The hit modifier rises in this order: front, flank, rear.
+> Hit and Evade | Modifier
+= Bomber
+{B} An Armodyne type. A bombing unit. It can attack from long range, ignoring obstacles, and can make area attacks that hit a wide area at once.
+> Types and Weapons | Type
+= Mission
+One of the parts of the game, in which you carry out an operation and fight to achieve a goal. It is divided into Command Mode and Active Mode.
+> Mission Screen
+= Charm
+A member ability. It shows how charming a member is. It affects relationships with members in the next room (neighbor effects). It is shown as icons in the game.
+> Member Data 2
+@0699
+= Fame
+How the public and headquarters rate your platoon. It rises and falls with what you, the captain, do. The higher your Fame, the more members with high abilities apply when you recruit. You may also find a wider choice of supplies.
+> Fame
+= Hit Rate
+The chance that an attack hits. The final hit rate is decided after all the modifiers, such as weapon and terrain modifiers, are applied.
+> Hit and Evade | Modifier
+= Hit Modifier
+One of the abilities of an Armodyne or weapon. It affects the hit rate when you attack in battle. The higher it is, the higher the hit rate.
+> Hit and Evade | Modifier
+= Main Member
+A member placed in the Member Rooms. Main members can train and grow, and can pilot Armodynes and sortie on missions.
+> Member Rooms Screen
+@069a
+= Member
+Someone who joins your platoon and acts with it. There are main members who take part in missions, sub-members who are reserves, and veterans who have already left the platoon.
+= Member Rooms
+The rooms where you place your main members. Rooms to the left and right also show how close people are to each other, and this causes neighbor effects.
+> Member Rooms Screen
+= Unit
+A name for one machine on the mission map.
+= Rank
+A measure of how a member stands. A rank goes up when its merit reaches a certain value. There is a training rank, raised by training, and a combat rank, raised in missions. "Rank" by itself means the total rank, which is both ranks added together. Members who reach rank 20 have to graduate from the platoon.
+> Rank
+@069b
+= Rank Limit
+A limit when you create a team for Battle, set by the rules you choose. A team cannot be used if the total rank of its members is over this value.
+> Battle
+= Green Spec
+An Armodyne spec with green camouflage. It has an advantage on grassland, but is weak in cities.
+> Spec
+= Neighbor Effect
+An effect that shows the relationship with members in the next rooms. Only the rooms directly to the left and right have an effect. Members' personality, Trust and charm are involved.
+> Neighbor Effects
+= Veteran
+A member registered in the list of veterans when they graduated or were discharged from the platoon. You can use them in Battle.
+> Veterans
+@069c
+= Linkage
+An effect that occurs in battle when units whose pilots have similar personalities are aiming at the same target. The unit that links up can attack without using up its own action for that turn.
+> Linkage | Mission
+= Love Effect
+{i5} A neighbor effect. When a member of the opposite sex with the same personality is in the next room, it seems to have some kind of influence.
+> Neighbor Effects
+= World Map
+A map that shows where your platoon is, on Earth and in space. Choose an area point on the World Map to go to the Area Map.
+> World Map Screen
+= Art
+A special ability that is triggered in battle under certain conditions. Members may learn arts when their combat rank goes up. You can also teach them with the item Art.
+> Arts | Mission

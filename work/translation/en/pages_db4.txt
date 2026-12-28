@@ -1,0 +1,92 @@
+@0718 History of Earth
+In the middle of the 21st century, space technology made remarkable progress.
+And at last, humanity began to settle on Mars. Many people set out for this new frontier full of hope.
+Around the same time, to keep a conflict between two great powers from growing into a world war, the international community concluded an arms treaty. This led the world to look for a way to become one, and in the end a unified world government, the Global Union (GU), was established.
+The old nations disappeared, and the world was divided into six states: NAS (North America), SAS (South America), EES (East Eurasia), WES (West Eurasia), AFS (Africa) and OCS (Oceania).
+People dreamed of a world without war under the GU. But the world came to face new problems: the economic chaos that followed unification, new friction between the states, and the rise of many anti-government forces.
+Years are counted in GC (Global Calendar). The events of this story, later called the "Mars Incident", took place in GC 31.
+@0719 History of Mars
+Migration began in the middle of the 21st century, and many hopeful researchers and pioneers moved there.
+But when it turned out that controlling the environment was difficult, everything changed. Mars became a place where Earth's failures were forced to live.
+Then, in the chaos after the GU was founded, Earth was in no state to keep up its interest in Mars. Abandoned, Mars was forced to build a world that could stand on its own, and to survive in its harsh environment, it became a world controlled by strict laws.
+After more than half a century, Mars had gained science and technology greater than Earth's, built on its strict social rules. It came to send unmanned transports to supply Earth with excellent products and with rich mineral resources from the asteroids and elsewhere.
+People have not traveled between the two for a long time, so little is known on Earth about what Martian society is really like.
+@071a GU
+Short for "Global Union". It is the first world government in Earth's history.
+The current President is Ray Balavia, from AFS.
+It is divided into six states: NAS, SAS, EES, WES, AFS and OCS. (Because of population and cultural issues, Eurasia is not split into Europe and Asia, but into east and west by a line that runs along the Yenisei River and the old India-Pakistan border.)
+The founding of the GU saved many poor countries from crisis, but the more a country had already developed, the more it lost.
+The GU also has many problems, such as cultural and ethnic conflicts that go back to the old days, and the many anti-government groups that oppose the union. In particular, the conflict between the states is speeding up an arms race within the limits of the arms treaty, and the horrors of the old days could well be repeated.
+@071b Central (GUCF)
+Central is the common name of the Global Union Central Force (GUCF).
+It is the standing army of the GU. Its headquarters are at Anadol in WES.
+Before the Mars Incident, it mediated conflicts between the states and carried out rescue and support work across state lines. It was active as a humanitarian organization, set apart from the state armies with their growing military tension.
+Since the Mars Incident, Central has shifted its main duty to guarding against the MO. The "independent mobile platoons" were newly set up to carry on its former duties.
+Each state has a state army to keep the peace, and officially Central is in charge of them all. In reality, though, running a state army is left to the state government. For that reason, equipment and organization differ from state to state, and this is what causes the arms race between them.
+@071c G1
+#World Broadcasting Station Global 1
+An organization under the GU, set up to correct the information gap in the world. The huge broadcasting satellite in geostationary orbit at its center is also called G1.
+All of the world's information is gathered and broadcast here. People receive it mainly on small mobile devices called PUDs (Personal Universal Devices), and can watch it anywhere.
+G1 is basically run on taxes, but it also has advertising income, which covers part of its costs. Many companies advertise on G1, since they can reach people all over the world. But G1 itself does not need sponsors, so it selects those companies by its own standards.
+The current director of G1 is Myce Gary, who has already been in office for over ten years.
+Besides G1, Earth has many local nets and the Underground Net, but unlike on G1, their information is not screened, so it takes a great deal of effort to find the truth there. Very few people now use any source of information other than G1.
+Two smaller satellites, Idas and Lynceus, support the main G1 satellite.
+@071d Armodyne
+The Armodyne is a weapon based on the Armoloid, a humanoid work machine about 6 m tall that was developed for use on Mars. A two-legged Armoloid handles rough ground better than treads, and because its master-slave controls trace the movements of the person inside, it is intuitive and quick to learn. It also had the advantage of producing skilled operators in a short time.
+Once the technology to handle 1G was established, Martian Armoloids came to be used on Earth, too, for many purposes. They did well in guarding facilities, in riot control and in regional conflicts (especially when there was no need to destroy the enemy, in city fighting where damage to buildings had to be kept low, and in taking over terrorist bases), and proved useful as weapons, too. The Armodyne is an Armoloid specialized as a weapon.
+After the arms treaty was signed, the development of conventional high-performance weapons was banned. The Armodyne is not considered a weapon by itself, so the states developed it as a means of building up their forces without breaking the treaty. Central, the GU's army, also uses it as its main equipment.
+@071e Armo-carrier
+In the middle of the 21st century, Dr. J. P. Wasson invented the Wasson engine. It applies a high voltage to a pair of plates called Wasson elements, and reduces the inertia (mass) of an object placed between them.
+By combining the Wasson engine with the compact fusion reactor, which had already been developed, aircraft became able to carry large amounts of heavy goods. This contributed greatly to later space development, but it also led to transports that could carry many Armodynes.
+These dedicated Armodyne transports are called Armo-carriers. Under the treaty, Armo-carriers themselves are unarmed, but since they can quickly take an Armodyne unit anywhere in the world, the combination became a military threat.
+Wasson engines constantly use a lot of power, so they are only fitted to large airships and the like that can carry a fusion reactor. And because some worry about the safety of fusion reactors, they are not used much by civilians.
+@071f Gloria Affair
+In GC 20, the Gloria (officially the Gloria Angel), a civilian spaceplane from NAS, strayed off course on its way back to the Florida spaceport and exploded in midair over EES.
+EES, which investigated the crash site, gave only a vague statement: "It exploded in midair for some reason."
+NAS was not satisfied with these findings, and offered to make a detailed on-site investigation in EES to find the cause. But EES flatly refused, on the grounds that the crash site was a place that involved military secrets.
+This answer made NAS distrustful. It took the view that EES had judged the Gloria to be violating its airspace and shot it down.
+The two states had already been at odds, and from this point on, they came to see each other as enemies.
+@0720 SSPS
+#Space Solar Power Station
+A huge array of solar panels, with a total area of several square km, built in space at the start of the 21st century. At its center is equipment to send power to the ground wirelessly.
+On Rectenna Island, an uninhabited island in OCS (part of Indonesia when the SSPS was completed), stands the "rectenna" that receives the power sent from the SSPS.
+Three SSPS were planned, but while the second was being built, a compact fusion reactor was successfully put into practical use, so the project was cut short.
+Today, it is less important as an ordinary power supply than as the energy source for the hydrogen plant built on the island. The hydrogen made here is supplied all over the world and used for many purposes.
+@0721 Clarke Int'l Spaceport
+An airport for spaceplanes, built at sea near the Solomon Islands at the start of the 21st century for international use.
+It is made up of five connected Mega-Floats on the sea.
+When it was first built, countries used it to launch and land rockets and shuttles for space development.
+At the height of the Mars migration project, many groups of settlers used it as their gateway to space. At first it was a single Mega-Float, but it was extended as its use grew, until it reached the present five. In recent years, too, it is used by the transports that bring goods from Mars to the ground, and by the sightseeing spaceplanes that private airlines run for the public. It is still the gateway to space for the world of the GU.
+@0722 Luna
+At present, the Moon has mining bases, factories, Central garrisons and other facilities.
+In particular, private companies have built many factories there to take advantage of the endless electric power on the lunar surface. Products made on the Moon and the minerals mined there are sent to low Earth orbit by mass driver, and spaceplanes carry them from there to Clarke Spaceport.
+Few people live there permanently. Most are there for a short time, such as facility staff and tourists at the lunar sightseeing hotels.
+At the L2 point, on the far side of the Moon, is the Drake Space Observatory.
+@0723 Orbital Catapult
+A huge cylindrical structure floating at Lagrange point L5.
+It is a spaceship catapult for quick trips between Earth and Mars. Ships are accelerated and launched as they pass through the inside of its rings.
+In structure, it is like a giant mass driver, but it is powered by Wasson engines instead of electromagnetic force. When the output of a row of Wasson engines is graded, an object passing through them accelerates as if it were falling, pulled by gravity. For that reason, even great acceleration does not harm the crew or cargo inside (because the whole ship and everything in it accelerate at the same time, as if in free fall).
+Since it uses Wasson engines, it is sometimes called the Wasson Catapult.
+Mars has a similar facility, which is also used to slow ships down.
+@0724 Elysium
+A large mother ship used for travel between Mars and Earth. It is about 480 m long.
+It has been in use since the dawn of the Mars migration project, and after many refits and repairs, it has been in service for nearly half a century.
+It can dock with up to eight transports. The docking arm rotates together with the docked ships, creating artificial gravity of 0.3 to 0.8 G inside them.
+It has a D-3He fusion rocket engine. This engine alone can speed up and slow down powerfully for long periods, but used together with a Wasson engine, it can now reach Mars in as little as 10 days.
+At the height of the Mars migration project, it carried many groups of settlers. Now that people no longer travel between the planets, it is mainly used as the mother ship for unmanned transports that trade with Mars.
+There are currently six Elysium-class ships. The MO also uses them to send its troops to Earth.
+@0725 Ambro
+Artificial meat, eaten on Mars as the main source of protein.
+Dr. Voct, who was a biologist, had been collecting the genetic information of Earth's animals since before contact with Earth was cut off. When Mars had to stand on its own, he used this information to devise a way of producing food called Ambro.
+Ambro is a system that uses the genetic information of livestock to grow muscle tissue alone, quickly and in large amounts, in the same way as artificial organs are made. It tastes almost as good as real meat, and is excellent in safety and price as well. The invention of Ambro also set off the population growth of Mars.
+Several decades later, killing and eating living animals has become foreign to the people of Mars. This has a great influence on the ideology of today's Martians.
+@0726 Martian Society
+Martian society had several social systems and incidents that were not known on Earth.
+One of them is the class system of "Citizens" and "Minors".
+Citizens are the class recognized as those who run society, while Minors are the class that receives its benefits. It was originally a qualification system made to run Martian society efficiently. To qualify, one must complete six years of 1G adaptation training at an orbital facility and pass a qualifying exam by the age of 25.
+Minors, on the other hand, are residents of Mars who refused this training or could not pass the exam. They do not have certain rights, such as the freedom to choose a job or change their home, or the right to vote, and they are limited in having children. However, there were advantages, too: they had few duties and paid less tax, and in the early days of Mars, being a Minor was one of the choices open to residents. But as the population grew, the law was changed to give Minors more duties and to make it hard for those from Minor families to qualify, and Minors are now an oppressed class.
+@0727 PSY Project
+A plan to remodel humanity, carried out in secret by Gary of G1 and Darel's faction on Mars. It is based on a paper that Professor Todd Nemo wrote in GC 18.
+According to the paper, before they had language, the ancestors of humanity had the ability to convey emotions in a way that went beyond it. That ability was driven out as language developed, but traces of it still remain in humans today. And in rare cases, it can appear in modern people as sharp intuition or powerful charisma.
+Academia did not accept the paper, and Professor Nemo lost his authority. But that backlash was orchestrated by Gary, who wanted to keep the discovery for himself.
+With Darel's help, Gary developed a way to bring out this ability artificially through genetic manipulation. They called the people who gained it PSY. Darel meant to use the PSY to create the ultimate army. But Gary had an even bigger scheme. He planned to turn all of humanity into PSY with an airborne retrovirus, and have G1 control the world.

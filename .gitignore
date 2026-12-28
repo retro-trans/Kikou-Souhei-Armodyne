@@ -1,0 +1,13 @@
+# game data and anything derived from it
+*.iso
+*.pss
+*.m2v
+*.p2s
+work/source/
+work/build/
+work/output/
+work/emulator/
+work/playtests/
+work/translation/**/*.jp.json
+incoming/
+__pycache__/
