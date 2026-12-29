@@ -72,7 +72,7 @@ def play(g, out, macro, cols, scale):
         s.save(out / f'{name}.png')
 def args(argv):
     p = argparse.ArgumentParser(); p.add_argument('run'); p.add_argument('name'); p.add_argument('state'); p.add_argument('macro')
-    p.add_argument('--card', default='main'); p.add_argument('--iso', default=str(ROOT / 'work/output/Armodyne_EN_v0.1.2.iso')); p.add_argument('--cols', type=int, default=5); p.add_argument('--scale', type=float, default=.5); p.add_argument('--port', type=int, default=0); return p.parse_args(argv)
+    p.add_argument('--card', default='main'); p.add_argument('--iso', default=str(ROOT / 'work/output/Armodyne_EN_v0.8.0.iso')); p.add_argument('--cols', type=int, default=5); p.add_argument('--scale', type=float, default=.5); p.add_argument('--port', type=int, default=0); return p.parse_args(argv)
 def one(g, a):
     """STATE '.' carries on from where the live session is."""
     raw = Path(a.run).resolve() / 'raw'; out = raw / a.name; out.mkdir(parents=True, exist_ok=True); (out / 'macro.txt').write_text(f'{a.iso}\n{a.state}\n{a.card}\n{a.macro}\n')
@@ -83,7 +83,7 @@ def main():
     import contextlib, io
     from multiprocessing.connection import Client, Listener
     if sys.argv[1] == 'serve':
-        run, card, port = sys.argv[2:5]; iso = Path((sys.argv[5:] or [ROOT / 'work/output/Armodyne_EN_v0.1.2.iso'])[0]).resolve()
+        run, card, port = sys.argv[2:5]; iso = Path((sys.argv[5:] or [ROOT / 'work/output/Armodyne_EN_v0.8.0.iso'])[0]).resolve()
         with Session(BIOS, iso, storage=Path(run).resolve() / 'cards' / card) as g, Listener(('127.0.0.1', int(port))) as l:
             print('ready', flush=True)
             while True:

@@ -1,4 +1,4 @@
-# Coverage report, build 0.1.2
+# Coverage report, build 0.8.0
 
 Source: *Kikou Souhei Armodyne* (Japan), SCPS-15114, PlayStation 2. Target language: English.
 Translation coverage and playtest coverage are separate things and are listed separately.

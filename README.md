@@ -16,7 +16,7 @@ Join pow's Discord: **[discord.gg/nZBZfTDfCP](https://discord.gg/nZBZfTDfCP)**
 
 ## Play it
 
-The latest release is **[v0.1.2](https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/tag/v0.1.2)**, the first public patch.
+The latest release is **[v0.8.0](https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/tag/v0.8.0)**, the first public patch.
 
 It covers the story, battles, menus, database and the in-game manual, and adds English subtitles to the opening and ending movies.
 
@@ -32,12 +32,12 @@ To patch by hand, download the patch for your disc:
 
 | Platform | Edition | Required input | Patch |
 |---|---|---|---|
-| PS2 | Japanese (SCPS-15114) | Untouched Japanese ISO | [`Armodyne_EN_v0.1.2.xdelta`](https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/download/v0.1.2/Armodyne_EN_v0.1.2.xdelta) |
+| PS2 | Japanese (SCPS-15114) | Untouched Japanese ISO | [`Armodyne_EN_v0.8.0.xdelta`](https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/download/v0.8.0/Armodyne_EN_v0.8.0.xdelta) |
 
 Apply it with [xdelta3](https://github.com/jmacd/xdelta-gpl/releases):
 
 ```sh
-xdelta3 -d -s "Kikou Souhei Armodyne (Japan).iso" Armodyne_EN_v0.1.2.xdelta Armodyne_EN_v0.1.2.iso
+xdelta3 -d -s "Kikou Souhei Armodyne (Japan).iso" Armodyne_EN_v0.8.0.xdelta Armodyne_EN_v0.8.0.iso
 ```
 
 | File | Size in bytes | SHA-1 |
@@ -46,7 +46,7 @@ xdelta3 -d -s "Kikou Souhei Armodyne (Japan).iso" Armodyne_EN_v0.1.2.xdelta Armo
 | Patch | 104,950,297 | `21392564273923dac32540803a64dfaa2c7f02ca` |
 | English ISO | 2,144,141,312 | `bbe45dcf76f985a27e3983f5fff94d8b2b1af695` |
 
-SHA-256 values are in the release's [build manifest](https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/download/v0.1.2/BUILD-MANIFEST.json).
+SHA-256 values are in the release's [build manifest](https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/download/v0.8.0/BUILD-MANIFEST.json).
 
 If your copy is a CHD, extract it to an ISO first.
 

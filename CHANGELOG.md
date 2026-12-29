@@ -1,8 +1,12 @@
 # Changelog
 
+## 0.8.0 (2026-12-29)
+
+First public release. The same game image as 0.1.2, byte for byte, under a new version number. 0.1.2 was public for a short time and is withdrawn.
+
 ## 0.1.2 (2026-12-28)
 
-First public release. It redraws two manual pages that 0.1.1 had missed. Everything else in the game is the same as in 0.1.1.
+Two manual pages that 0.1.1 did not redraw. Everything else in the game is the same as in 0.1.1.
 
 - Manual, Arts: "Comrades Power" is now "Comrade Power" here too.
 - Manual, Veterans: the highlight of the "sub-members" link sits on the words again.
