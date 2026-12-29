@@ -16,17 +16,23 @@ Join pow's Discord: **[discord.gg/nZBZfTDfCP](https://discord.gg/nZBZfTDfCP)**
 
 ## Play it
 
-**The patch has not been released yet.** Version 0.1.2 is built and tested. When it is published, it will be on the [releases page](https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases).
+The latest release is **[v0.1.2](https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/tag/v0.1.2)**, the first public patch.
 
 It covers the story, battles, menus, database and the in-game manual, and adds English subtitles to the opening and ending movies.
 
 ### Apply
 
-These are the instructions for version 0.1.2, once it is released.
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest):
+
+1. Open Retro Trans and click **Refresh catalog**.
+2. In **Automatic**, select your Japanese ISO. The app should recognize it as *Kikou Souhei Armodyne*.
+3. Leave the target on **Latest**, choose a new file name and click **Patch**. The app downloads the patch and checks the result.
+
+To patch by hand, download the patch for your disc:
 
 | Platform | Edition | Required input | Patch |
 |---|---|---|---|
-| PS2 | Japanese (SCPS-15114) | Untouched Japanese ISO | `Armodyne_EN_v0.1.2.xdelta` |
+| PS2 | Japanese (SCPS-15114) | Untouched Japanese ISO | [`Armodyne_EN_v0.1.2.xdelta`](https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/download/v0.1.2/Armodyne_EN_v0.1.2.xdelta) |
 
 Apply it with [xdelta3](https://github.com/jmacd/xdelta-gpl/releases):
 
@@ -39,6 +45,8 @@ xdelta3 -d -s "Kikou Souhei Armodyne (Japan).iso" Armodyne_EN_v0.1.2.xdelta Armo
 | Japanese ISO | 2,144,141,312 | `3353684fc67641cfea1a08ba73799d039946d800` |
 | Patch | 104,950,297 | `21392564273923dac32540803a64dfaa2c7f02ca` |
 | English ISO | 2,144,141,312 | `bbe45dcf76f985a27e3983f5fff94d8b2b1af695` |
+
+SHA-256 values are in the release's [build manifest](https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/download/v0.1.2/BUILD-MANIFEST.json).
 
 If your copy is a CHD, extract it to an ISO first.
 
@@ -119,7 +127,7 @@ This is an unofficial fan translation. The game belongs to its rights holders.
 
 An AI model, Claude by Anthropic, did the translation, the tools and the testing in PCSX2 so far.
 
-Omiya Soft and Sony Computer Entertainment made the original game. The project also uses FFmpeg, xdelta3, Capstone, Keystone and PCSX2. The cover in the preview comes from [libretro-thumbnails](https://github.com/libretro-thumbnails/Sony_-_PlayStation_2).
+Omiya Soft and Sony Computer Entertainment made the original game. The project also uses Retro Trans, FFmpeg, xdelta3, Capstone, Keystone and PCSX2. The cover in the preview comes from [libretro-thumbnails](https://github.com/libretro-thumbnails/Sony_-_PlayStation_2).
 
 ## Status
 

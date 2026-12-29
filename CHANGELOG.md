@@ -2,7 +2,7 @@
 
 ## 0.1.2 (2026-12-28)
 
-Two manual pages that 0.1.1 did not redraw. Everything else in the game is the same as in 0.1.1.
+First public release. It redraws two manual pages that 0.1.1 had missed. Everything else in the game is the same as in 0.1.1.
 
 - Manual, Arts: "Comrades Power" is now "Comrade Power" here too.
 - Manual, Veterans: the highlight of the "sub-members" link sits on the words again.
